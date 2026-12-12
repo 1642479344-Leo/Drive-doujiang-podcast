@@ -1,0 +1,185 @@
+[
+  {
+    "date_str": "2026-12-13",
+    "title": "赛博豆浆油条 | 12月13日：AI逼出密码惊魂与全球基建换锁",
+    "summary_one_liner": "今日聚焦AI对现代密码学的深远冲击、全球地缘政治及财政动荡、具身智能与大厂生态的最新变革。",
+    "highlights": [
+      "🔒 AI大模型逼出全球密码学安全危机，科技巨头与美政府联合呼吁加速向后量子密码标准迁移。",
+      "💼 预测市场Kalshi迎来机构大单狂潮，美大选及能源政策风险引发千万级区块交易对冲。",
+      "🤖 具身智能融资退潮下的资本逆势黑马，鹿明机器人凭借数据工厂定位斩获数亿元新融资。"
+    ],
+    "articles": [
+      {
+        "article_id": "art-1",
+        "category_id": "tech_ai",
+        "category_name": "🤖 科技与 AI 动态",
+        "title": "知名音乐人Boys Noize畅谈科技极客心路与投资哲学",
+        "summary": "知名电子音乐人Boys Noize在忙碌的巡演与专辑发布间隙，分享了他对个人科技工具偏好、过往数字音频插件回忆及投资理财的深度思考。",
+        "full_text": "在今年完成与九寸钉乐队（Nine Inch Nails）的巡演并接连发行合作专辑与第六张个人录音室专辑后，知名电子音乐人亚历克斯·里达（Alex Ridha），即广大乐迷熟知的Boys Noize，依然保持着极高的创作与演出热度。在接受科技媒体采访时，他不仅分享了自己在数字音乐制作中不可或缺的硬软件工具，还回忆了2015年停产的经典效果器插件CamelPhat所带来的创作灵感。\n\n作为一名资深的科技极客与创作者，里达坦言在快节奏的巡演生活中，选择真正提升效率且经得起时间考验的数码工具至关重要。他结合多年来在电子音乐制作一线的丰富经验，探讨了硬件投资与创意回报之间的平衡艺术，为新一代独立音乐人和数字创作者提供了极具价值的行业洞察与生活平衡指南。",
+        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Boys-Noize-pls-cr-Ian-Buosi.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "source": "The Verge",
+        "source_url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire"
+      },
+      {
+        "article_id": "art-2",
+        "category_id": "tech_ai",
+        "category_name": "🤖 科技与 AI 动态",
+        "title": "全球人口分布地图揭示人类居住极限与生存空间",
+        "summary": "一项基于高分辨率网格的人口密度研究显示，全球绝大多数人口集中在16%的土地上，而极端干旱、寒冷及地形限制构成了人类居住的主要地理障碍。",
+        "full_text": "一项最新的全球人口分布地图研究引发了地理学界与公众的广泛关注。研究显示，在一个约1平方公里的网格单元内，只要居住着至少1人便被定义为有人居住区。令人惊叹的是，这些区域仅占全球总陆地面积的约16%，却容纳了全球818亿总人口中的绝大部分，仅有180万人生活在这一范围之外。\n\n除了极少数气候极度恶劣的无人区外，地图直观揭示了限制人类居住的六大自然原因，其中干旱、极端严寒、水体湿地以及高山陡坡占据了绝大多数无人居住土地。这项研究不仅为理解全球人口地理分布提供了极具视觉冲击力的大数据视角，也为人类未来应对气候变化和资源规划提供了重要的基础参考数据。",
+        "image_url": "https://wherewelive.bogachev.fr/og.png",
+        "source": "Hacker News Frontpage",
+        "source_url": "https://wherewelive.bogachev.fr/"
+      },
+      {
+        "article_id": "art-3",
+        "category_id": "tech_ai",
+        "category_name": "🤖 科技与 AI 动态",
+        "title": "埃隆·马斯克旗下SpaceX与特斯拉合并传闻为何戛然而止",
+        "summary": "前特斯拉报道记者披露了埃隆·马斯克旗下SpaceX与特斯拉曾短暂筹划、最终却仓促叫停的合并内幕，核心阻碍直指财务数字及庞大AI投资考量。",
+        "full_text": "在埃隆·马斯克的商业版图中，近期传出了一个令人震惊的消息：SpaceX与特斯拉曾一度接近宣布合并，但该交易却在最后关头戛然而止。据前《华尔街日报》特斯拉记者透露，这桩引发业界巨大猜测的合并案最终破裂，最核心的原因归结于财务数字的分歧，以及双方在战略重组上无法调和的矛盾。\n\n当前，作为传统输血主力车的汽车业务正面临激烈竞争与盈利压力，特斯拉正内部调配资源全力押注Robotaxi和Optimus人形机器人，以支撑其庞大而昂贵的AI宏伟蓝图。然而，面对这一系列深刻的业务转型与资本震荡，马斯克本人却表现得异乎寻常地安静，这也让资本市场对特斯拉在失去了传统业务强力支撑后的未来发展走向产生了更多担忧与讨论。",
+        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268913_Tesla_Reporter_Sean_OKane_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "source": "The Verge",
+        "source_url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart"
+      },
+      {
+        "article_id": "art-4",
+        "category_id": "tech_ai",
+        "category_name": "🤖 科技与 AI 动态",
+        "title": "Ptolemy开源项目实现苹果芯片高效运行经典Mac OS",
+        "summary": "全新开源的Ptolemy项目通过Hypervisor与Metal加速，成功在Apple Silicon Mac上以全速模拟运行原生PowerPC架构的Mac OS 9及早期OS X系统。",
+        "full_text": "对于怀念昔日Power Mac G4或PowerBook G4经典设备的苹果电脑用户而言，一个名为Ptolemy的趣味开源模拟器项目带来了福音。该软件专为Apple Silicon架构设计，能够在最新的Mac电脑上以窗口或全屏模式原生运行未加修改的PowerPC版Mac OS 9.2.2以及早期Mac OS X 10.0至10.5 Leopard系统。\n\n在技术实现上，Ptolemy巧妙借助了苹果官方的Hypervisor.framework将PowerPC机器指令翻译为ARM64代码并在CPU核心上高效执行，同时通过Metal图形接口驱动虚拟化的ATI Radeon或3dfx Voodoo显卡完成2D和3D硬件加速。作为由人类开发者协同多个前沿AI模型共同打造的趣味 hobby 项目，最新发布的1.0 beta 6版本标志着该模拟器在性能和稳定性上取得了历史性突破。",
+        "image_url": "https://repository-images.githubusercontent.com/1425445320/740f7a14-ac63-4917-9e36-eeca04434f45",
+        "source": "Hacker News Frontpage",
+        "source_url": "https://github.com/dadanobel/ptolemy"
+      },
+      {
+        "article_id": "art-5",
+        "category_id": "finance_business",
+        "category_name": "💼 财经与商业",
+        "title": "机构大单频现预测市场Kalshi，豪掷数百万对冲政治与经济风险",
+        "summary": "机构投资者近期在预测市场平台Kalshi上频繁进行百万级大宗交易，巨额资金涌入美国地方选举、油价及体育赛事等多元化合约以对冲宏观风险。",
+        "full_text": "在预测市场平台Kalshi上，机构投资者近期正掀起一股大宗交易热潮，数百万美元资金密集成交于涵盖选举结果、国际油价以及重大体育赛事的各类事件合约中。公开数据显示，在不久前德克萨斯州长选举结果揭晓前夕，曾出现过多笔总额达200万美元的机构大宗交易，押注现任共和党州长胜选，尽管最终民主党候选人爆冷胜出，但这创下了该平台单日机构交易金额的新高。\n\nKalshi业务发展副总裁马克斯·克劳利分析指出，此类通过场外私人协商执行以避免公开市场价格波动的“大宗交易”频发，反映出华尔街机构正将事件合约作为对冲特定政策风险的有效工具。例如，围绕德州选举的大额押注很大程度上是为了对冲当地未来数据中心监管政策变动带来的商业风险，这也标志着预测市场正在从投机娱乐演变为主流金融机构不可或缺的风险管理新阵地。",
+        "image_url": "https://image.cnbcfm.com/api/v1/image/108566151-1796717975668-gettyimages-2302800152-PREDICTION_MARKETS_MIDTERMS.jpeg?v=1796717996&w=1920&h=1080",
+        "source": "CNBC Top News",
+        "source_url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html"
+      },
+      {
+        "article_id": "art-6",
+        "category_id": "finance_business",
+        "category_name": "💼 财经与商业",
+        "title": "普林西尔金融集团遭遇长期系统瘫痪，储户养老金账户管理敲响警钟",
+        "summary": "知名投资管理机构普林西尔金融集团遭遇大规模持续数日的严重系统故障，导致无数客户无法访问401(k)养老金账户，引发对数字化退休资产安全的热议。",
+        "full_text": "对于许多在美国爱荷华州得梅因市普林西尔金融集团（Principal Financial Group）持有传统401(k)养老金账户的储户而言，刚刚过去的一周堪称一场精神煎熬。由于该投资巨头遭遇了罕见且持续数日的超长系统服务中断，大批退休储户连续多日无法登录在线平台查看、调整或管理自己的核心资产，引发了广泛的焦虑与社会热议。\n\n面对这场突如其来的技术故障，有储户幽默地借用已故传奇喜剧演员诺姆·麦克唐纳（Norm Macdonald）在经典SNL节目中的讽刺桥段进行自我调侃，反思现代金融体系过度依赖数字化系统背后潜在的脆弱性。虽然长期来看，退休账户的管理本应遵循安全的美元成本平均法进行自动化复利增值，但此次大面积停机事件再度给各大金融机构敲响了警钟：在追求技术升级的同时，确保基础设施的高可用性与投资者知情权永远是不能触碰的底线。",
+        "image_url": "https://image.cnbcfm.com/api/v1/image/108569716-1797034184767-gettyimages-915919322-NUP_149714_0014.jpeg?v=1797034212&w=1920&h=1080",
+        "source": "CNBC Top News",
+        "source_url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html"
+      },
+      {
+        "article_id": "art-7",
+        "category_id": "finance_business",
+        "category_name": "💼 财经与商业",
+        "title": "美国2027年将全面实施Medicaid全新工作要求，数百万受保人面临合规挑战",
+        "summary": "美国医疗保险和医疗补助服务中心宣布自2027年起对Medicaid项目实施严格的工作及社区服务新规，数百万低收入民众面临资格审查与合规压力。",
+        "full_text": "数百万美国低收入民众即将在新的一年里迎来联邦医疗补助（Medicaid）资格认定规则的重大变革。根据新规要求，符合条件的成年受益人每月必须完成至少80小时的工作、职业培训或社区服务等活动，或者满足等同于该工时的最低月收入门槛，方能继续保留医疗保障资格，在校就读的学生则可享受部分豁免。\n\n尽管相关联邦法案已正式落地，部分州也已开启前期摸底询问，但为了缓和过渡期冲击，当局推出了一项可持续至2027年6月30日的“免责”过渡期，允许各州在此期间暂不取消未达标者的医疗福利资格。然而，医疗政策专家与权益倡导者依然深感担忧，他们担心大量弱势群体可能因不熟悉复杂的申报程序或缺乏合规证明而意外失去基本医疗保障。",
+        "image_url": "https://image.cnbcfm.com/api/v1/image/108158534-1749742279212-gettyimages-2214082336-lv203479_qtqjjzl1_6qtafm76.jpeg?v=1796996660&w=1920&h=1080",
+        "source": "CNBC Top News",
+        "source_url": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html"
+      },
+      {
+        "article_id": "art-8",
+        "category_id": "world",
+        "category_name": "🌍 国际时政与全球要闻",
+        "title": "预算谈判陷入长期僵局，比利时首相巴特·德韦弗正式宣布辞职",
+        "summary": "由于政府内部五党执政联盟在紧缩预算方案上分歧严重且多次谈判破裂，比利时首相巴特·德韦弗宣布辞职，国王已同意其担任看守政府首相。",
+        "full_text": "比利时政坛近期遭遇重大震荡，首相巴特·德韦弗（Bart De Wever）在政府多次未能就国家紧缩预算达成一致后正式宣布辞职。比利时王室随后证实，国王菲利普已正式接受其辞呈，并要求现政府继续留任处理日常行政事务，这意味着德韦弗将暂时以看守内阁首相身份维持国家运转。\n\n作为佛兰芒保守派领导人，德韦弗此前领导了一个五党联合政府，但由于其中一方坚决拒绝其余四方共同商定的财政紧缩与预算改革方案，导致执政联盟陷入了长达数月的政治僵局。随着政府的垮台，比利时未来面临着重新组建执政联盟或提前举行议会选举的抉择，此前由紧缩计划引发的大规模罢工和公共交通瘫痪已对当地社会经济造成了显著冲击。",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+        "source": "BBC World",
+        "source_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "article_id": "art-9",
+        "category_id": "world",
+        "category_name": "🌍 国际时政与全球要闻",
+        "title": "塞尔维亚炸药厂连环爆炸事故致多人伤亡，幸存者惊恐回忆惊魂瞬间",
+        "summary": "塞尔维亚贝尔格莱德附近一家大型炸药厂发生十余起剧烈连环爆炸，造成至少11人遇难，当地幸存者向媒体惊恐讲述了屋顶被掀翻的恐怖瞬间。",
+        "full_text": "塞尔维亚首都贝尔格莱德附近的巴里奇（Barič）镇日前发生了一起震惊全国的重大工业安全事故。当地一家大型炸药厂在清晨突然发生特大连环爆炸，据国家地震测局监测，在短短15分钟内该区域连续记录到了超过10次剧烈震爆，事故目前已造成至少11人不幸遇难，周边大量民房严重受损。\n\n居住在附近奥布雷诺瓦茨镇的幸存者武卡辛·久罗维奇向媒体心有余悸地回忆，爆炸发生时正值清晨熟睡之际，剧烈的震波先是让他误以为发生了强烈地震，紧接着的二次爆炸直接将他整个人向后掀翻。当他惊恐地与住在事发核心区的家人取得联系时，得到的答复却是屋顶和玻璃已全部被炸毁、抬头即可望见天空。目前，当地救援及事故调查工作仍在紧张进行中。",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17d3/live/86bfc6c0-f639-11f1-a11e-7d1d67700488.jpg",
+        "source": "BBC World",
+        "source_url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "article_id": "art-10",
+        "category_id": "world",
+        "category_name": "🌍 国际时政与全球要闻",
+        "title": "美国密尔沃基清真寺遭遇仇恨枪击袭击，武装平民勇斗枪手阻止更大惨剧",
+        "summary": "美国威斯康星州密尔沃基市一座伊斯兰中心遭遇身穿防弹衣的19岁极端枪手袭击，造成1人死亡，一名持枪平民英勇开枪将凶手击毙避免了更严重伤亡。",
+        "full_text": "美国威斯康星州密尔沃基市发生了一起针对穆斯林社区的有预谋仇恨枪击事件。当地时间周五下午，正当信众聚集在密尔沃基伊斯兰达瓦中心进行日常礼拜时，一名身穿印有纳粹万字旗防弹衣的19岁枪手凯登·菲特雷尔（Kaiden Fitterer）突然从车中走出并持枪疯狂扫射，现场正进行网络直播的镜头记录下了这惊悚的一幕。\n\n警方通报称，袭击当场造成一名志愿者安全卫士不幸遇难、另一人受伤。危急关头，现场一名反应神速的持枪平民果断拔枪与嫌疑人交火并将其当场击毙。密尔沃基警察局长杰弗里·诺曼公开赞扬了该平民的英雄壮举，称其极其迅速且勇敢的行动成功化解了更大规模的流血惨剧，目前联邦执法机构已按仇恨犯罪正式介入深入调查。",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
+        "source": "BBC World",
+        "source_url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "article_id": "art-11",
+        "category_id": "world",
+        "category_name": "🌍 国际时政与全球要闻",
+        "title": "流亡九年后重返西班牙本土，加泰罗尼亚前主席普伊格德门特再度呼吁独立",
+        "summary": "在西班牙最高法院解除逮捕令后，流亡海外九年的加泰罗尼亚前分离主义领袖普伊格德门特乘机返回巴塞罗那，并在地区议会发表重燃独立的演讲。",
+        "full_text": "加泰罗尼亚地区前分离主义领导人卡莱斯·普伊格德门特（Carles Puigdemont）在经历长达九年的自我流亡生活后，日前乘坐包机顺利返回西班牙巴塞罗那。几个小时后，他在大批支持者的簇拥下现身加泰罗尼亚地区议会并发表公开演讲，再度公开呼吁加泰罗尼亚追求地区独立与自治未来。\n\n普伊格德门特的顺利归国得益于西班牙最高法院此前在10月作出的一项裁决，该裁决正式解除与其在2017年无视马德里中央政府禁令强行组织独立公投有关的逮捕令。自当年公投失败后，普伊格德门特长期流亡比利时。此次高调回归并重申独立主张，标志着沉寂多年的西班牙地缘政治与加泰罗尼亚独立议题再度被推上风口浪尖。",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
+        "source": "BBC World",
+        "source_url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "article_id": "art-12",
+        "category_id": "china",
+        "category_name": "🇨🇳 国内热点与社会民生",
+        "title": "入世二十五周年：中国以制度型开放与全球共享发展红利",
+        "summary": "中国正式加入世界贸易组织迎来二十五周年纪念，从当年的规则接轨者跃升为多边贸易体制与全球经济治理的重要参与者、建设者。",
+        "full_text": "回望25年前，历经长达15年艰苦谈判的中国正式成为世贸组织第143个成员。彼时国内曾对入世冲击产生过种种担忧，但四分之一个世纪的风雨历程证明，主动融入全球化不仅没有击垮中国经济，反而通过全方位的制度型开放倒逼了国内深层次改革，极大地激发了市场活力与产业竞争力。\n\n这25年里，中国全面履行世贸承诺，清理修订法律法规，持续对接国际高标准经贸规则，使“中国制造”丰富了全球货架，同时也让车厘子、牛油果等全球优质农产品走入了寻常百姓家。面对当前逆全球化思潮涌动与保护主义抬头，中国坚定维护以世贸组织为核心的多边贸易体制，积极参与多方临时上诉仲裁安排及电子商务等前沿领域新规则的制定。面向未来，中国将继续以高水平开放为世界经济持续提供确定性与新机遇。",
+        "image_url": "",
+        "source": "中新网要闻",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-12/10747644.shtml"
+      },
+      {
+        "article_id": "art-13",
+        "category_id": "china",
+        "category_name": "🇨🇳 国内热点与社会民生",
+        "title": "透视2026年终消费购物车：以旧换新与内外双循环激活内需潜能",
+        "summary": "截至11月底中国消费品以旧换新政策累计带动销售超2.2万亿元，微观“购物车”折射出中国经济在供需双向发力下的强劲韧性与升级脉动。",
+        "full_text": "当2026年行至最后一个月，评估全年宏观经济答卷不仅需要查阅冷暖的统计公报，更可以通过观察老百姓实实在在的“购物车”来感知温度。截至11月30日，今年全国消费品以旧换新政策已累计带动相关商品销售额突破2.2万亿元，惠及超过2.85亿人次。这一组万亿级庞大数字背后，是亿万家庭在绿色节能、智能升级等消费选择上的微小决策汇聚而成的澎湃动能。\n\n消费端的持续活跃，离不开供给侧结构性改革与内外双循环的高效畅通。一方面，政策精准发力降低了居民更新家电与耐用品的成本，倒逼企业向智能化与绿色低碳深耕；另一方面，庞大的国内大市场通过顺畅的跨境物流将全球优质商品源源不断引入国内，让广大消费者在充分选择中享受开放红利。总而言之，小小的购物车装满了民生福祉，也承载着中国经济稳中向好的坚定底气。",
+        "image_url": "",
+        "source": "中新网要闻",
+        "source_url": "https://www.chinanews.com.cn/ll/2026/12-12/10747642.shtml"
+      },
+      {
+        "article_id": "art-14",
+        "category_id": "deep_insight",
+        "category_name": "💡 行业深度与商业洞察",
+        "title": "固态变压器赛道迎来百家争鸣，技术攻坚与器件级均压专利成破局关键",
+        "summary": "在数据中心与新能源高压架构爆发推动下，固态变压器（SST）赛道半年内涌现近百家玩家，中科海奥最新拿下的IGBT动态均压专利凸显工程化落地的硬核竞争。",
+        "full_text": "在2026年持续躁动的固态变压器（SST）赛道上，产业化进程正从概念验证加速驶入工程落地期。预见能源获悉，中科海奥近期成功斩获一项名为“基于FPGA的栅极控制IGBT串联动态均压方法及系统”的核心专利授权。在行业头部玩家订单破GW、参与企业从年初十几家飙升至近百家的白热化竞争背景下，该专利直指整机可靠性与器件寿命这一决定系统成败的关键核心痛点。\n\n回顾近年来SST商业化演进，由于过去碳化硅等核心器件成本高昂，下游迟迟缺乏替换传统工频变压器的动力。然而，随着英伟达等巨头在800V直流数据中心架构上的白皮书发布，以及国内碳化硅自给率与供应链成熟度的成倍提升，SST单台造价在一年内大幅下降，逼近传统交流系统成本线。尽管市场表面呈现百家争鸣的热闹景象，但从实际送样验证与头部企业手握大单的集中度来看，真正能够挂网稳定运行并穿越价格战周期的，依然是一张考验底层硬实力的短名单。",
+        "image_url": "https://images.tmtpost.com/uploads/images/2026/12/9310b7b3c8b49363775b0c3e3dc2d263_1797070023.jpg",
+        "source": "钛媒体",
+        "source_url": "https://www.tmtpost.com/8238170.html"
+      },
+      {
+        "article_id": "art-15",
+        "category_id": "deep_insight",
+        "category_name": "💡 行业深度与商业洞察",
+        "title": "腾讯系音乐MAU一年骤降七千万，字节汽水音乐凭免费模式强势偷家",
+        "summary": "最新行业数据显示腾讯旗下三大音乐App月活一年内合计减少近7000万，而字节跳动旗下的汽水与番茄音乐则借助抖音生态的免费流与推荐算法实现逆势暴增。",
+        "full_text": "国内在线音乐流媒体市场近期正经历深刻的格局变动。易观千帆与QuestMobile的最新数据显示，腾讯音乐旗下的酷我、QQ音乐和酷狗三大核心App在过去一年中遭遇了明显的月活下滑，合计MAU减少将近7000万。与此同时，字节跳动旗下的汽水音乐及番茄音乐凭借独特的免费听歌模式与抖音强大的推荐流截流，月活实现爆发式增长，在下沉市场与年轻群体中构成了强力分流。\n\n尽管用户规模遭遇收缩，但从腾讯音乐三季报来看，其付费会员数与ARPPU值仍在稳步提升，音乐订阅收入保持稳健增长，说明其核心高付费意愿群体并未流失。字节跳动通过“抖音导流+广告变现”的汽水音乐走的是规模化免费路线，而腾讯则在巩固版权库的同时深度深耕超级会员与线下演出生态。这场围绕音乐场景的存量与增量博弈，本质上折射出免费流量大盘与高质量内容订阅在商业化路径上的分道扬镳与长期共存。",
+        "image_url": "https://images.tmtpost.com/uploads/images/2026/12/45275ba609d1b68d9b7e0c777261891c_1797069318.jpg",
+        "source": "钛媒体",
+        "source_url": "https://www.tmtpost.com/8237989.html"
+      }
+    ],
+    "wechat_markdown": "## 📋 今日三大核心看点\n- 🔒 AI大模型逼出全球密码学安全危机，科技巨头与美政府联合呼吁加速向后量子密码标准迁移。\n- 💼 预测市场Kalshi迎来机构大单狂潮，美大选及能源政策风险引发千万级区块交易对冲。\n- 🤖 具身智能融资退潮下的资本逆势黑马，鹿明机器人凭借数据工厂定位斩获数亿元新融资。\n\n## 🤖 科技与 AI 动态\n\n### 知名音乐人Boys Noize畅谈科技极客心路与投资哲学\n![知名音乐人Boys Noize畅谈科技极客心路与投资哲学](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Boys-Noize-pls-cr-Ian-Buosi.jpg?quality=90&strip=all&crop=0,0,100,100)\n知名电子音乐人Boys Noize在忙碌的巡演与专辑发布间隙，分享了他对个人科技工具偏好、过往数字音频插件回忆及投资理财的深度思考。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-1) · 来源：The Verge\n\n### 全球人口分布地图揭示人类居住极限与生存空间\n![全球人口分布地图揭示人类居住极限与生存空间](https://wherewelive.bogachev.fr/og.png)\n一项基于高分辨率网格的人口密度研究显示，全球绝大多数人口集中在16%的土地上，而极端干旱、寒冷及地形限制构成了人类居住的主要地理障碍。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-2) · 来源：Hacker News Frontpage\n\n### 埃隆·马斯克旗下SpaceX与特斯拉合并传闻为何戛然而止\n![埃隆·马斯克旗下SpaceX与特斯拉合并传闻为何戛然而止](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268913_Tesla_Reporter_Sean_OKane_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100)\n前特斯拉报道记者披露了埃隆·马斯克旗下SpaceX与特斯拉曾短暂筹划、最终却仓促叫停的合并内幕，核心阻碍直指财务数字及庞大AI投资考量。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-3) · 来源：The Verge\n\n### Ptolemy开源项目实现苹果芯片高效运行经典Mac OS\n![Ptolemy开源项目实现苹果芯片高效运行经典Mac OS](https://repository-images.githubusercontent.com/1425445320/740f7a14-ac63-4917-9e36-eeca04434f45)\n全新开源的Ptolemy项目通过Hypervisor与Metal加速，成功在Apple Silicon Mac上以全速模拟运行原生PowerPC架构的Mac OS 9及早期OS X系统。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-4) · 来源：Hacker News Frontpage\n\n## 💼 财经与商业\n\n### 机构大单频现预测市场Kalshi，豪掷数百万对冲政治与经济风险\n![机构大单频现预测市场Kalshi，豪掷数百万对冲政治与经济风险](https://image.cnbcfm.com/api/v1/image/108566151-1796717975668-gettyimages-2302800152-PREDICTION_MARKETS_MIDTERMS.jpeg?v=1796717996&w=1920&h=1080)\n机构投资者近期在预测市场平台Kalshi上频繁进行百万级大宗交易，巨额资金涌入美国地方选举、油价及体育赛事等多元化合约以对冲宏观风险。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-5) · 来源：CNBC Top News\n\n### 普林西尔金融集团遭遇长期系统瘫痪，储户养老金账户管理敲响警钟\n![普林西尔金融集团遭遇长期系统瘫痪，储户养老金账户管理敲响警钟](https://image.cnbcfm.com/api/v1/image/108569716-1797034184767-gettyimages-915919322-NUP_149714_0014.jpeg?v=1797034212&w=1920&h=1080)\n知名投资管理机构普林西尔金融集团遭遇大规模持续数日的严重系统故障，导致无数客户无法访问401(k)养老金账户，引发对数字化退休资产安全的热议。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-6) · 来源：CNBC Top News\n\n### 美国2027年将全面实施Medicaid全新工作要求，数百万受保人面临合规挑战\n![美国2027年将全面实施Medicaid全新工作要求，数百万受保人面临合规挑战](https://image.cnbcfm.com/api/v1/image/108158534-1749742279212-gettyimages-2214082336-lv203479_qtqjjzl1_6qtafm76.jpeg?v=1796996660&w=1920&h=1080)\n美国医疗保险和医疗补助服务中心宣布自2027年起对Medicaid项目实施严格的工作及社区服务新规，数百万低收入民众面临资格审查与合规压力。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-7) · 来源：CNBC Top News\n\n## 🌍 国际时政与全球要闻\n\n### 预算谈判陷入长期僵局，比利时首相巴特·德韦弗正式宣布辞职\n![预算谈判陷入长期僵局，比利时首相巴特·德韦弗正式宣布辞职](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg)\n由于政府内部五党执政联盟在紧缩预算方案上分歧严重且多次谈判破裂，比利时首相巴特·德韦弗宣布辞职，国王已同意其担任看守政府首相。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-8) · 来源：BBC World\n\n### 塞尔维亚炸药厂连环爆炸事故致多人伤亡，幸存者惊恐回忆惊魂瞬间\n![塞尔维亚炸药厂连环爆炸事故致多人伤亡，幸存者惊恐回忆惊魂瞬间](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17d3/live/86bfc6c0-f639-11f1-a11e-7d1d67700488.jpg)\n塞尔维亚贝尔格莱德附近一家大型炸药厂发生十余起剧烈连环爆炸，造成至少11人遇难，当地幸存者向媒体惊恐讲述了屋顶被掀翻的恐怖瞬间。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-9) · 来源：BBC World\n\n### 美国密尔沃基清真寺遭遇仇恨枪击袭击，武装平民勇斗枪手阻止更大惨剧\n![美国密尔沃基清真寺遭遇仇恨枪击袭击，武装平民勇斗枪手阻止更大惨剧](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg)\n美国威斯康星州密尔沃基市一座伊斯兰中心遭遇身穿防弹衣的19岁极端枪手袭击，造成1人死亡，一名持枪平民英勇开枪将凶手击毙避免了更严重伤亡。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-10) · 来源：BBC World\n\n### 流亡九年后重返西班牙本土，加泰罗尼亚前主席普伊格德门特再度呼吁独立\n![流亡九年后重返西班牙本土，加泰罗尼亚前主席普伊格德门特再度呼吁独立](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg)\n在西班牙最高法院解除逮捕令后，流亡海外九年的加泰罗尼亚前分离主义领袖普伊格德门特乘机返回巴塞罗那，并在地区议会发表重燃独立的演讲。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-11) · 来源：BBC World\n\n## 🇨🇳 国内热点与社会民生\n\n### 入世二十五周年：中国以制度型开放与全球共享发展红利\n中国正式加入世界贸易组织迎来二十五周年纪念，从当年的规则接轨者跃升为多边贸易体制与全球经济治理的重要参与者、建设者。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-12) · 来源：中新网要闻\n\n### 透视2026年终消费购物车：以旧换新与内外双循环激活内需潜能\n截至11月底中国消费品以旧换新政策累计带动销售超2.2万亿元，微观“购物车”折射出中国经济在供需双向发力下的强劲韧性与升级脉动。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-13) · 来源：中新网要闻\n\n## 💡 行业深度与商业洞察\n\n### 固态变压器赛道迎来百家争鸣，技术攻坚与器件级均压专利成破局关键\n![固态变压器赛道迎来百家争鸣，技术攻坚与器件级均压专利成破局关键](https://images.tmtpost.com/uploads/images/2026/12/9310b7b3c8b49363775b0c3e3dc2d263_1797070023.jpg)\n在数据中心与新能源高压架构爆发推动下，固态变压器（SST）赛道半年内涌现近百家玩家，中科海奥最新拿下的IGBT动态均压专利凸显工程化落地的硬核竞争。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-14) · 来源：钛媒体\n\n### 腾讯系音乐MAU一年骤降七千万，字节汽水音乐凭免费模式强势偷家\n![腾讯系音乐MAU一年骤降七千万，字节汽水音乐凭免费模式强势偷家](https://images.tmtpost.com/uploads/images/2026/12/45275ba609d1b68d9b7e0c777261891c_1797069318.jpg)\n最新行业数据显示腾讯旗下三大音乐App月活一年内合计减少近7000万，而字节跳动旗下的汽水与番茄音乐则借助抖音生态的免费流与推荐算法实现逆势暴增。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-15) · 来源：钛媒体\n\n## 🔍 本期播客深度拆解话题\n1. AI与密码惊魂周：后量子密码迁移的迫切性\n2. 腾讯系MAU下滑与字节汽水音乐的商业化博弈\n3. 具身智能投资降温：整机内卷与数据工厂的新风口",
+    "audio_rel_path": "episodes/2026-12-13.mp3",
+    "html_rel_path": "episodes/2026-12-13.html",
+    "duration_seconds": 1059,
+    "file_size_bytes": 16950970,
+    "pub_date_rfc2822": "Sat, 12 Dec 2026 16:46:08 +0000"
+  }
+]

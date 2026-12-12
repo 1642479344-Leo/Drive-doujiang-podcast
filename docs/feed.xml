@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>赛博豆浆油条</title>
+    <link>https://1642479344-Leo.github.io/Drive-doujiang-podcast/</link>
+    <atom:link href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <language>zh-cn</language>
+    <description><![CDATA[每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，配早咖啡风片头与温暖氛围铺底，陪伴通勤路上的 15–20 分钟。]]></description>
+    <lastBuildDate>Sat, 12 Dec 2026 16:46:08 +0000</lastBuildDate>
+    <itunes:subtitle>阿乐的每日晨间深度新闻播客</itunes:subtitle>
+    <itunes:author>阿乐 &amp; AI 晨间编辑部</itunes:author>
+    <itunes:summary>每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，配早咖啡风片头与温暖氛围铺底，陪伴通勤路上的 15–20 分钟。</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>阿乐 &amp; AI 晨间编辑部</itunes:name>
+      <itunes:email>podcast@example.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/cover.jpg" />
+    <image>
+      <url>https://1642479344-Leo.github.io/Drive-doujiang-podcast/cover.jpg</url>
+      <title>赛博豆浆油条</title>
+      <link>https://1642479344-Leo.github.io/Drive-doujiang-podcast/</link>
+    </image>
+    <itunes:category text="News">
+      <itunes:category text="Daily News" />
+    </itunes:category>
+    <item>
+      <title>赛博豆浆油条 | 12月13日：AI逼出密码惊魂与全球基建换锁</title>
+      <link>https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html</link>
+      <guid isPermaLink="false">cyber-doujiang-2026-12-13</guid>
+      <pubDate>Sat, 12 Dec 2026 16:46:08 +0000</pubDate>
+      <description><![CDATA[今日聚焦AI对现代密码学的深远冲击、全球地缘政治及财政动荡、具身智能与大厂生态的最新变革。]]></description>
+      <itunes:summary>今日聚焦AI对现代密码学的深远冲击、全球地缘政治及财政动荡、具身智能与大厂生态的最新变革。</itunes:summary>
+      <content:encoded><![CDATA[<h2>📋 今日三大核心看点</h2>
+<ul>
+<li>🔒 AI大模型逼出全球密码学安全危机，科技巨头与美政府联合呼吁加速向后量子密码标准迁移。</li>
+<li>💼 预测市场Kalshi迎来机构大单狂潮，美大选及能源政策风险引发千万级区块交易对冲。</li>
+<li>🤖 具身智能融资退潮下的资本逆势黑马，鹿明机器人凭借数据工厂定位斩获数亿元新融资。</li>
+</ul>
+<h2>🤖 科技与 AI 动态</h2>
+<h3>知名音乐人Boys Noize畅谈科技极客心路与投资哲学</h3>
+<p><img alt="知名音乐人Boys Noize畅谈科技极客心路与投资哲学" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Boys-Noize-pls-cr-Ian-Buosi.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" /><br />
+知名电子音乐人Boys Noize在忙碌的巡演与专辑发布间隙，分享了他对个人科技工具偏好、过往数字音频插件回忆及投资理财的深度思考。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-1">📖 点击阅读详细中文全文</a> · 来源：The Verge</p>
+<h3>全球人口分布地图揭示人类居住极限与生存空间</h3>
+<p><img alt="全球人口分布地图揭示人类居住极限与生存空间" src="https://wherewelive.bogachev.fr/og.png" /><br />
+一项基于高分辨率网格的人口密度研究显示，全球绝大多数人口集中在16%的土地上，而极端干旱、寒冷及地形限制构成了人类居住的主要地理障碍。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-2">📖 点击阅读详细中文全文</a> · 来源：Hacker News Frontpage</p>
+<h3>埃隆·马斯克旗下SpaceX与特斯拉合并传闻为何戛然而止</h3>
+<p><img alt="埃隆·马斯克旗下SpaceX与特斯拉合并传闻为何戛然而止" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268913_Tesla_Reporter_Sean_OKane_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" /><br />
+前特斯拉报道记者披露了埃隆·马斯克旗下SpaceX与特斯拉曾短暂筹划、最终却仓促叫停的合并内幕，核心阻碍直指财务数字及庞大AI投资考量。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-3">📖 点击阅读详细中文全文</a> · 来源：The Verge</p>
+<h3>Ptolemy开源项目实现苹果芯片高效运行经典Mac OS</h3>
+<p><img alt="Ptolemy开源项目实现苹果芯片高效运行经典Mac OS" src="https://repository-images.githubusercontent.com/1425445320/740f7a14-ac63-4917-9e36-eeca04434f45" /><br />
+全新开源的Ptolemy项目通过Hypervisor与Metal加速，成功在Apple Silicon Mac上以全速模拟运行原生PowerPC架构的Mac OS 9及早期OS X系统。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-4">📖 点击阅读详细中文全文</a> · 来源：Hacker News Frontpage</p>
+<h2>💼 财经与商业</h2>
+<h3>机构大单频现预测市场Kalshi，豪掷数百万对冲政治与经济风险</h3>
+<p><img alt="机构大单频现预测市场Kalshi，豪掷数百万对冲政治与经济风险" src="https://image.cnbcfm.com/api/v1/image/108566151-1796717975668-gettyimages-2302800152-PREDICTION_MARKETS_MIDTERMS.jpeg?v=1796717996&amp;w=1920&amp;h=1080" /><br />
+机构投资者近期在预测市场平台Kalshi上频繁进行百万级大宗交易，巨额资金涌入美国地方选举、油价及体育赛事等多元化合约以对冲宏观风险。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-5">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>普林西尔金融集团遭遇长期系统瘫痪，储户养老金账户管理敲响警钟</h3>
+<p><img alt="普林西尔金融集团遭遇长期系统瘫痪，储户养老金账户管理敲响警钟" src="https://image.cnbcfm.com/api/v1/image/108569716-1797034184767-gettyimages-915919322-NUP_149714_0014.jpeg?v=1797034212&amp;w=1920&amp;h=1080" /><br />
+知名投资管理机构普林西尔金融集团遭遇大规模持续数日的严重系统故障，导致无数客户无法访问401(k)养老金账户，引发对数字化退休资产安全的热议。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-6">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>美国2027年将全面实施Medicaid全新工作要求，数百万受保人面临合规挑战</h3>
+<p><img alt="美国2027年将全面实施Medicaid全新工作要求，数百万受保人面临合规挑战" src="https://image.cnbcfm.com/api/v1/image/108158534-1749742279212-gettyimages-2214082336-lv203479_qtqjjzl1_6qtafm76.jpeg?v=1796996660&amp;w=1920&amp;h=1080" /><br />
+美国医疗保险和医疗补助服务中心宣布自2027年起对Medicaid项目实施严格的工作及社区服务新规，数百万低收入民众面临资格审查与合规压力。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-7">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h2>🌍 国际时政与全球要闻</h2>
+<h3>预算谈判陷入长期僵局，比利时首相巴特·德韦弗正式宣布辞职</h3>
+<p><img alt="预算谈判陷入长期僵局，比利时首相巴特·德韦弗正式宣布辞职" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg" /><br />
+由于政府内部五党执政联盟在紧缩预算方案上分歧严重且多次谈判破裂，比利时首相巴特·德韦弗宣布辞职，国王已同意其担任看守政府首相。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-8">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>塞尔维亚炸药厂连环爆炸事故致多人伤亡，幸存者惊恐回忆惊魂瞬间</h3>
+<p><img alt="塞尔维亚炸药厂连环爆炸事故致多人伤亡，幸存者惊恐回忆惊魂瞬间" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17d3/live/86bfc6c0-f639-11f1-a11e-7d1d67700488.jpg" /><br />
+塞尔维亚贝尔格莱德附近一家大型炸药厂发生十余起剧烈连环爆炸，造成至少11人遇难，当地幸存者向媒体惊恐讲述了屋顶被掀翻的恐怖瞬间。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-9">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>美国密尔沃基清真寺遭遇仇恨枪击袭击，武装平民勇斗枪手阻止更大惨剧</h3>
+<p><img alt="美国密尔沃基清真寺遭遇仇恨枪击袭击，武装平民勇斗枪手阻止更大惨剧" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg" /><br />
+美国威斯康星州密尔沃基市一座伊斯兰中心遭遇身穿防弹衣的19岁极端枪手袭击，造成1人死亡，一名持枪平民英勇开枪将凶手击毙避免了更严重伤亡。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-10">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>流亡九年后重返西班牙本土，加泰罗尼亚前主席普伊格德门特再度呼吁独立</h3>
+<p><img alt="流亡九年后重返西班牙本土，加泰罗尼亚前主席普伊格德门特再度呼吁独立" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg" /><br />
+在西班牙最高法院解除逮捕令后，流亡海外九年的加泰罗尼亚前分离主义领袖普伊格德门特乘机返回巴塞罗那，并在地区议会发表重燃独立的演讲。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-11">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h2>🇨🇳 国内热点与社会民生</h2>
+<h3>入世二十五周年：中国以制度型开放与全球共享发展红利</h3>
+<p>中国正式加入世界贸易组织迎来二十五周年纪念，从当年的规则接轨者跃升为多边贸易体制与全球经济治理的重要参与者、建设者。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-12">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h3>透视2026年终消费购物车：以旧换新与内外双循环激活内需潜能</h3>
+<p>截至11月底中国消费品以旧换新政策累计带动销售超2.2万亿元，微观“购物车”折射出中国经济在供需双向发力下的强劲韧性与升级脉动。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-13">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h2>💡 行业深度与商业洞察</h2>
+<h3>固态变压器赛道迎来百家争鸣，技术攻坚与器件级均压专利成破局关键</h3>
+<p><img alt="固态变压器赛道迎来百家争鸣，技术攻坚与器件级均压专利成破局关键" src="https://images.tmtpost.com/uploads/images/2026/12/9310b7b3c8b49363775b0c3e3dc2d263_1797070023.jpg" /><br />
+在数据中心与新能源高压架构爆发推动下，固态变压器（SST）赛道半年内涌现近百家玩家，中科海奥最新拿下的IGBT动态均压专利凸显工程化落地的硬核竞争。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-14">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
+<h3>腾讯系音乐MAU一年骤降七千万，字节汽水音乐凭免费模式强势偷家</h3>
+<p><img alt="腾讯系音乐MAU一年骤降七千万，字节汽水音乐凭免费模式强势偷家" src="https://images.tmtpost.com/uploads/images/2026/12/45275ba609d1b68d9b7e0c777261891c_1797069318.jpg" /><br />
+最新行业数据显示腾讯旗下三大音乐App月活一年内合计减少近7000万，而字节跳动旗下的汽水与番茄音乐则借助抖音生态的免费流与推荐算法实现逆势暴增。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.html#art-15">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
+<h2>🔍 本期播客深度拆解话题</h2>
+<ol>
+<li>AI与密码惊魂周：后量子密码迁移的迫切性</li>
+<li>腾讯系MAU下滑与字节汽水音乐的商业化博弈</li>
+<li>具身智能投资降温：整机内卷与数据工厂的新风口</li>
+</ol>]]></content:encoded>
+      <enclosure url="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-13.mp3" length="16950970" type="audio/mpeg" />
+      <itunes:duration>00:17:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/cover.jpg" />
+    </item>
+  </channel>
+</rss>

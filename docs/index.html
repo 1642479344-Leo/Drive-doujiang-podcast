@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>赛博豆浆油条</title>
+  <link rel="alternate" type="application/rss+xml" title="赛博豆浆油条" href="feed.xml" />
+  <style>
+:root {
+  --bg: #0f1117;
+  --card: #171a24;
+  --card-inner: #1d2230;
+  --text: #eceff4;
+  --muted: #9aa4b2;
+  --accent: #f59e0b;
+  --border: #262b3a;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.75;
+}
+.container { max-width: 760px; margin: 0 auto; padding: 20px 14px 72px; }
+a { color: #fbbf24; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.header {
+  display: flex; gap: 18px; align-items: center;
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 16px; padding: 18px; margin-bottom: 22px;
+}
+.cover { width: 92px; height: 92px; border-radius: 14px; object-fit: cover; flex-shrink: 0; }
+.title { margin: 0 0 6px; font-size: 1.4rem; }
+.subtitle { margin: 0 0 10px; color: var(--muted); font-size: 0.92rem; }
+.rss-bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.btn {
+  display: inline-block; background: var(--accent); color: #111827;
+  font-weight: 600; font-size: 0.85rem; padding: 6px 12px; border-radius: 8px;
+  border: none; cursor: pointer;
+}
+.card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 14px; padding: 18px; margin-bottom: 16px;
+}
+.sticky-player {
+  position: sticky; top: 8px; z-index: 20;
+  background: rgba(23, 26, 36, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  border-radius: 14px; padding: 14px 16px; margin-bottom: 18px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+.meta { color: var(--muted); font-size: 0.84rem; margin-bottom: 6px; }
+audio { width: 100%; margin: 8px 0 2px; height: 38px; }
+.section-heading {
+  margin: 26px 0 12px; font-size: 1.15rem; color: #fde68a;
+  display: flex; align-items: center; gap: 8px;
+}
+.news-card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 14px; padding: 18px; margin-bottom: 16px;
+  scroll-margin-top: 120px;
+}
+.news-title {
+  margin: 0 0 10px; font-size: 1.18rem; line-height: 1.45; color: #ffffff;
+}
+.news-img {
+  width: 100%; max-height: 320px; object-fit: cover;
+  border-radius: 10px; margin: 4px 0 12px; display: block;
+  background: #11141c;
+}
+.news-summary {
+  margin: 0 0 12px; color: #d5dbe5; font-size: 0.96rem;
+}
+.full-article {
+  background: var(--card-inner);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+.full-article summary {
+  cursor: pointer; font-weight: 600; color: #fbbf24;
+  font-size: 0.92rem; list-style: none; display: flex; align-items: center; justify-content: space-between;
+}
+.full-article summary::-webkit-details-marker { display: none; }
+.full-article[open] summary { margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+.full-body p { margin: 0 0 12px; font-size: 0.95rem; color: #e5e9f0; }
+.full-body p:last-child { margin-bottom: 0; }
+.source-foot {
+  margin-top: 10px; font-size: 0.8rem; color: var(--muted);
+  display: flex; justify-content: space-between; align-items: center;
+}
+.highlights ul { margin: 8px 0 0; padding-left: 20px; }
+.highlights li { margin-bottom: 6px; color: #e5e9f0; }
+.back-link { display: inline-block; margin-bottom: 14px; font-size: 0.9rem; }
+@media (max-width: 520px) {
+  .header { flex-direction: column; align-items: flex-start; }
+  .cover { width: 82px; height: 82px; }
+}
+</style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <img class="cover" src="cover.jpg" alt="赛博豆浆油条" />
+      <div>
+        <h1 class="title">赛博豆浆油条</h1>
+        <p class="subtitle">每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，配早咖啡风片头与温暖氛围铺底，陪伴通勤路上的 15–20 分钟。</p>
+        <div class="rss-bar">
+          <a class="btn" href="feed.xml">📡 查看 RSS 订阅源</a>
+          <button class="btn" style="background:#262b3a;color:#eceff4;" onclick="copyRss()">📋 复制 Apple 播客链接</button>
+        </div>
+      </div>
+    </header>
+    <div class="card">
+      <div class="meta">🔥 最新一期 · 2026-12-13 · 时长 17 分 39 秒</div>
+      <h2 style="margin: 0 0 6px; font-size: 1.15rem;">
+        <a href="episodes/2026-12-13.html">赛博豆浆油条 | 12月13日：AI逼出密码惊魂与全球基建换锁</a>
+      </h2>
+      <p style="margin: 0 0 10px; color: var(--muted); font-size: 0.92rem;">今日聚焦AI对现代密码学的深远冲击、全球地缘政治及财政动荡、具身智能与大厂生态的最新变革。</p>
+      <audio controls preload="none" src="episodes/2026-12-13.mp3"></audio>
+      <div style="margin-top: 8px; font-size: 0.88rem;">
+        <a href="episodes/2026-12-13.html">📖 打开今日中文图文早报（含配图与详细中文全文）→</a>
+      </div>
+    </div>
+  </div>
+  <script>
+    function copyRss() {
+      const url = "https://1642479344-Leo.github.io/Drive-doujiang-podcast/feed.xml".startsWith("http")
+        ? "https://1642479344-Leo.github.io/Drive-doujiang-podcast/feed.xml"
+        : new URL("feed.xml", window.location.href).href;
+      navigator.clipboard.writeText(url).then(() => alert("已复制 RSS 链接，打开 iPhone 播客 App → 资料库 → 通过 URL 关注节目 即可订阅！"));
+    }
+  </script>
+</body>
+</html>
