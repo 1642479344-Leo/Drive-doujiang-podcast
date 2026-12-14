@@ -9,7 +9,7 @@
     <atom:link href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description><![CDATA[每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，配早咖啡风片头与温暖氛围铺底，陪伴通勤路上的 15–20 分钟。]]></description>
-    <lastBuildDate>Sun, 13 Dec 2026 23:26:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:43:43 +0000</lastBuildDate>
     <itunes:subtitle>阿乐的每日晨间深度新闻播客</itunes:subtitle>
     <itunes:author>阿乐 &amp; AI 晨间编辑部</itunes:author>
     <itunes:summary>每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，配早咖啡风片头与温暖氛围铺底，陪伴通勤路上的 15–20 分钟。</itunes:summary>
@@ -28,6 +28,90 @@
     <itunes:category text="News">
       <itunes:category text="Daily News" />
     </itunes:category>
+    <item>
+      <title>赛博豆浆油条 | 12月15日：AI代码生成视频大爆发与全球监管博弈</title>
+      <link>https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-15.html</link>
+      <guid isPermaLink="false">cyber-doujiang-2026-12-15</guid>
+      <pubDate>Mon, 14 Dec 2026 23:43:43 +0000</pubDate>
+      <description><![CDATA[今日聚焦AI代码生成视频与智能体编程新突破，追踪特朗普斡旋俄乌停火及全球科技巨头最新财报与地缘监管动态。]]></description>
+      <itunes:summary>今日聚焦AI代码生成视频与智能体编程新突破，追踪特朗普斡旋俄乌停火及全球科技巨头最新财报与地缘监管动态。</itunes:summary>
+      <content:encoded><![CDATA[<h2>📋 今日三大核心看点</h2>
+<ul>
+<li>🤖 深度盘点：DeepSeek重磅发布V4.1-Flash，携手华为昇腾并带来革命性电脑操作与许愿式编程能力。</li>
+<li>💼 商业洞察：甲骨文财报超预期且云收入飙升80%，特朗普媒体公司宣布合并核聚变初创企业TAE。</li>
+<li>🌍 国际时政：G20峰会期间普京与特朗普通话，俄乌双方同意在圣诞节期间实施短暂停火。</li>
+</ul>
+<h2>🤖 科技与 AI 动态</h2>
+<h3>美国24州总检察长联手起诉，阻挠预测市场开放体育博彩</h3>
+<p><img alt="美国24州总检察长联手起诉，阻挠预测市场开放体育博彩" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" /><br />
+以纽约州、俄亥俄州等地为首的24位州总检察长正式对商品期货交易委员会（CFTC）提起诉讼，试图阻止其放开预测市场提供体育赌博的联邦规则。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-15.html#art-1">📖 点击阅读详细中文全文</a> · 来源：The Verge</p>
+<h3>Kodiak人工智能卡车在得州开启每日无人驾驶货运常态化运营</h3>
+<p><img alt="Kodiak人工智能卡车在得州开启每日无人驾驶货运常态化运营" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" /><br />
+自动驾驶货运公司Kodiak AI正式撤下得克萨斯州公共高速公路上长途半挂卡车内的安全员，在达拉斯与休斯敦之间推出每日无人驾驶货运服务。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-15.html#art-2">📖 点击阅读详细中文全文</a> · 来源：The Verge</p>
+<h3>法国财政部及国库署信息系统遭黑客攻击，部分服务预防性下线</h3>
+<p><img alt="法国财政部及国库署信息系统遭黑客攻击，部分服务预防性下线" src="https://economie-gouv.epresspack.me/storage/clients/125/min-mefsien_1797035766.jpg" /><br />
+法国财政部下属的国库署（Direction générale du Trésor）信息系统近期遭遇网络攻击，黑客利用微软应用程序的近期漏洞实施入侵。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-15.html#art-3">📖 点击阅读详细中文全文</a> · 来源：Hacker News Frontpage</p>
+<h3>美国环保署计划关闭30年历史网络档案库，引发环保界强烈担忧</h3>
+<p><img alt="美国环保署计划关闭30年历史网络档案库，引发环保界强烈担忧" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK438_CLIMATE_CHANGE_C.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" /><br />
+美国环境保护署（EPA）宣布将于12月31日关闭其可搜索的网络历史档案库，此举将危及数万份可追溯至几十年前的重要环保历史记录。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-15.html#art-4">📖 点击阅读详细中文全文</a> · 来源：The Verge</p>
+<h3>纽约地铁案17岁嫌犯做无罪抗辩，摩洛哥任命首任驻以色列大使</h3>
+<p>纽约地铁袭击案17岁主犯出庭做无罪抗辩将以成年人受审；同时，摩洛哥国王穆罕默德六世正式任命该国首任驻以色列大使。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-15.html#art-9">📖 点击阅读详细中文全文</a> · 来源：综合编译</p>
+<h3>英军防务能力将跌至谷底，普京在G20峰会上否认俄乌战争系侵略</h3>
+<p>英国武装部队最高长官警告英军防务能力即将降至谷底；俄罗斯总统普京在G20峰会上发表视频讲话，坚称俄乌冲突并非俄罗斯挑起的“侵略”。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-15.html#art-10">📖 点击阅读详细中文全文</a> · 来源：综合编译</p>
+<h3>七部门联合打击职业技能虚假培训，揭秘千元“求职陪跑”骗局</h3>
+<p>人社部等七部门联合部署开展职业技能评价协同监管，同时媒体深度曝光了乱象丛生的“求职陪跑”天价骗局与AI代工内幕。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-15.html#art-11">📖 点击阅读详细中文全文</a> · 来源：综合编译</p>
+<h3>特朗普宣布俄乌达成圣诞短暂停火，多项民生与科技热点交织</h3>
+<p>美国总统特朗普在G20峰会上宣布俄罗斯与乌克兰已同意在圣诞节期间实施三天全面短暂停火，多项社会民生资讯同步更新。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-15.html#art-12">📖 点击阅读详细中文全文</a> · 来源：综合编译</p>
+<h2>💼 财经与商业</h2>
+<h3>特朗普媒体公司股东高票批准与核聚变初创企业TAE的合并交易</h3>
+<p><img alt="特朗普媒体公司股东高票批准与核聚变初创企业TAE的合并交易" src="https://image.cnbcfm.com/api/v1/image/108347552-1786393832832-gettyimages-2288110088-img_3986.jpeg?v=1793773271&amp;w=1920&amp;h=1080" /><br />
+美国总统特朗普旗下的媒体与科技集团股东周一投票批准了与核聚变初创公司TAE Technologies的全股票合并协议，押注未来AI能源需求。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-15.html#art-5">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>甲骨文第二财季营收大增38%超预期，云业务收入强势飙升80%</h3>
+<p><img alt="甲骨文第二财季营收大增38%超预期，云业务收入强势飙升80%" src="https://image.cnbcfm.com/api/v1/image/108469762-1793120289990-Screenshot_2026-10-27_at_125751_PM.png?v=1797032359&amp;w=1920&amp;h=1080" /><br />
+软件巨头甲骨文公布了表现亮眼的第二财季财报与强劲业绩指引，在积极加码AI基础设施的推动下，其云业务收入实现80%的大幅增长。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-15.html#art-6">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>联邦法官驳回美国司法部针对前FBI局长詹姆斯·科米刑事泄密案</h3>
+<p><img alt="联邦法官驳回美国司法部针对前FBI局长詹姆斯·科米刑事泄密案" src="https://image.cnbcfm.com/api/v1/image/108231156-17640110462025-11-24t174930z_656884731_rc243ia2k146_rtrmadp_0_usa-trump-comey.jpeg?v=1764011086&amp;w=1920&amp;h=1080" /><br />
+美国联邦法官于周一正式驳回了司法部对前联邦调查局局长詹姆斯·科米在2016年向媒体泄露机密信息的刑事起诉。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-15.html#art-7">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>苹果宣布推迟Apple Watch人工智能听觉功能以评估市场反馈</h3>
+<p><img alt="苹果宣布推迟Apple Watch人工智能听觉功能以评估市场反馈" src="https://image.cnbcfm.com/api/v1/image/108360783-1788982536486-gettyimages-2293832143-train0827.jpeg?v=1788982572&amp;w=1920&amp;h=1080" /><br />
+苹果公司周一宣布，原定于当天发布的Apple Watch人工智能听觉功能“Siri回顾”与“实时重放”将延期推出，以进一步优化和听取社区反馈。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-15.html#art-8">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h2>💡 行业深度与商业洞察</h2>
+<h3>证监会最新部署稳市机制，豆包手机助手下线系统级智能体服务</h3>
+<p><img alt="证监会最新部署稳市机制，豆包手机助手下线系统级智能体服务" src="https://images.tmtpost.com/uploads/images/2026/12/a340e34ed6c3479715a1be2232ba47f2_1797270488.jpg" /><br />
+中国证监会召开会议强调健全稳市机制与资本市场投融资综合改革；同时豆包手机助手宣布下线系统级智能体服务，涉及两款努比亚手机。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-15.html#art-13">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
+<h3>DeepSeek-V4.1-Flash重磅发布：华为昇腾参与训练，支持自主电脑操作</h3>
+<p><img alt="DeepSeek-V4.1-Flash重磅发布：华为昇腾参与训练，支持自主电脑操作" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797288750670-14.jpg" /><br />
+DeepSeek发布V4.1-Flash新模型，采用英伟达与华为昇腾950DT联合训练，全面支持百万Token上下文并实现颠覆性的自主电脑操作智能体能力。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-15.html#art-14">📖 点击阅读详细中文全文</a> · 来源：爱范儿</p>
+<h3>AI编程赛道加速向头部集中：Anything宣布关停应用构建业务</h3>
+<p><img alt="AI编程赛道加速向头部集中：Anything宣布关停应用构建业务" src="https://images.tmtpost.com/uploads/images/2026/12/2d362ca498c82ed75b1fe434e38086d2_1797255475.png" /><br />
+曾引爆全网的AI应用生成平台Anything宣布关闭应用构建与托管业务，凸显出在AI编程赛道中，中间层套壳工具正面临被头部模型厂商挤压的残酷现实。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-15.html#art-15">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
+<h2>🔍 本期播客深度拆解话题</h2>
+<ol>
+<li>DeepSeek-V4.1-Flash与AI智能体操作电脑的范式跃迁</li>
+<li>AI代码生成视频（Code2Video）引领视觉创作新浪潮</li>
+<li>特朗普媒体合并核聚变资产与AI算力能源大融合</li>
+</ol>]]></content:encoded>
+      <enclosure url="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-15.mp3" length="14384710" type="audio/mpeg" />
+      <itunes:duration>00:14:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/cover.jpg" />
+    </item>
     <item>
       <title>赛博豆浆油条 | 12月14日：苹果2027疯狂产品阵列曝光</title>
       <link>https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-14.html</link>
