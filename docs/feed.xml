@@ -9,7 +9,7 @@
     <atom:link href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description><![CDATA[每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，配早咖啡风片头与温暖氛围铺底，陪伴通勤路上的 15–20 分钟。]]></description>
-    <lastBuildDate>Mon, 14 Dec 2026 23:43:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 23:43:32 +0000</lastBuildDate>
     <itunes:subtitle>阿乐的每日晨间深度新闻播客</itunes:subtitle>
     <itunes:author>阿乐 &amp; AI 晨间编辑部</itunes:author>
     <itunes:summary>每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，配早咖啡风片头与温暖氛围铺底，陪伴通勤路上的 15–20 分钟。</itunes:summary>
@@ -28,6 +28,93 @@
     <itunes:category text="News">
       <itunes:category text="Daily News" />
     </itunes:category>
+    <item>
+      <title>赛博豆浆油条 | 12月16日：OpenAI安全审计商获20亿美元估值，谷歌推出Gemini Decision 2</title>
+      <link>https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-16.html</link>
+      <guid isPermaLink="false">cyber-doujiang-2026-12-16</guid>
+      <pubDate>Tue, 15 Dec 2026 23:43:32 +0000</pubDate>
+      <description><![CDATA[聚焦全球科技与AI前沿突破、宏观商业动态、地缘政治博弈及国内社会热点，为您带去每日深度晨间新闻打包。]]></description>
+      <itunes:summary>聚焦全球科技与AI前沿突破、宏观商业动态、地缘政治博弈及国内社会热点，为您带去每日深度晨间新闻打包。</itunes:summary>
+      <content:encoded><![CDATA[<h2>📋 今日三大核心看点</h2>
+<ul>
+<li>🤖 顶尖AI安全初创公司Goodfire完成20亿美元估值的新一轮融资，引发行业对大模型内部可解释性与对齐机制的高度关注。</li>
+<li>💼 联合Health发布2027年稳健但低于预期的展望，纽约市紧随西雅图之后正式立法禁止“杀熟”式个性化定价。</li>
+<li>🌍 俄乌冲突迎来重大进展，双方在白俄罗斯展开战争爆发以来最大规模的战俘交换，预计超3000人重获自由。</li>
+</ul>
+<h2>🤖 科技与 AI 动态</h2>
+<h3>OpenAI安全审计商Goodfire完成2亿美元融资，估值达21亿美元</h3>
+<p><img alt="OpenAI安全审计商Goodfire完成2亿美元融资，估值达21亿美元" src="https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701" /><br />
+专注于解析AI大模型内部行为的安全初创公司Goodfire宣布完成20亿美元估值的C轮融资，由NEA领投。该公司作为OpenAI等巨头的核心嵌入式审计商，致力于通过解构模型底层机制来提升AI对齐与安全性。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-16.html#art-1">📖 点击阅读详细中文全文</a> · 来源：TechCrunch AI</p>
+<h3>谷歌发布Gemini Decision 2，多模态与长文本处理速度大幅提升</h3>
+<p><img alt="谷歌发布Gemini Decision 2，多模态与长文本处理速度大幅提升" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png" /><br />
+谷歌DeepMind正式推出新一代决策模型Gemini Decision 2，在Artificial Analysis决策指数中名列前茅。该模型原生支持文本、图像、音频、视频与PDF，速度更快且保持每百万输入token仅0.10美元的极低定价。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-16.html#art-2">📖 点击阅读详细中文全文</a> · 来源：Hacker News Frontpage</p>
+<h3>谷歌宣布Gemini桌面端“电脑控制”功能在Mac上完全免费</h3>
+<p><img alt="谷歌宣布Gemini桌面端“电脑控制”功能在Mac上完全免费" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" /><br />
+谷歌宣布面向美国、印度、日本和韩国等地区的个人Google账户用户，在macOS的Gemini应用中免费开放“电脑使用”功能。用户可实时监控后台窗口，轻松完成批量编辑照片、提取PDF规格等繁琐桌面任务。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-16.html#art-3">📖 点击阅读详细中文全文</a> · 来源：The Verge</p>
+<h3>英伟达首款开源决策模型Nemotron 3.5 Decision正式发布</h3>
+<p><img alt="英伟达首款开源决策模型Nemotron 3.5 Decision正式发布" src="https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900" /><br />
+英伟达正式加入决策模型赛道，发布了首款开源、可定制的80亿参数模型Nvidia Nemotron 3.5 Decision。该模型针对极速与低成本重复任务设计，且对公司自身的硬件生态进行了深度调优。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-16.html#art-4">📖 点击阅读详细中文全文</a> · 来源：TechCrunch AI</p>
+<h2>💼 财经与商业</h2>
+<h3>美国医疗巨头UnitedHealth发布2027年稳健营收及盈利展望</h3>
+<p><img alt="美国医疗巨头UnitedHealth发布2027年稳健营收及盈利展望" src="https://image.cnbcfm.com/api/v1/image/107380673-1709241157276-gettyimages-1240215939-illustration.jpeg?v=1747234212&amp;w=1920&amp;h=1080" /><br />
+美国医疗健康巨头UnitedHealth Group于周二上调了2026年全年的调整后每股利润及销售额预期，并公布了2027年营收目标。其2027年超457亿美元的营收指引略低于华尔街分析师此前预期。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-16.html#art-5">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>纽约市成为美国第二个立法全面禁止“个性化定价”的城市</h3>
+<p><img alt="纽约市成为美国第二个立法全面禁止“个性化定价”的城市" src="https://image.cnbcfm.com/api/v1/image/108253789-17685996492026-01-16t213705z_1768130865_rc2i2ja19qz1_rtrmadp_0_costco-usa.jpeg?v=1768599724&amp;w=1920&amp;h=1080" /><br />
+纽约市于周一正式通过法案，全面禁止企业利用消费者个人隐私数据实施“杀熟”式个性化定价。继西雅图之后，该法案成为美国打击AI驱动歧视性定价浪潮中的又一重磅立法。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-16.html#art-6">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>美股周二盘点：甲骨文财报超预期上涨，英伟达跌至52周新低</h3>
+<p><img alt="美股周二盘点：甲骨文财报超预期上涨，英伟达跌至52周新低" src="https://image.cnbcfm.com/api/v1/image/108263229-1770643172340-gettyimages-2249472443-boivin-notitle251205_npwts.jpeg?v=1797358335&amp;w=1920&amp;h=1080" /><br />
+美股周二盘后表现分化，甲骨文因强劲财报走高，Cloudflare因签署巨额AI协议大涨。与此同时，英伟达股价延续颓势跌至52周新低，网络安全板块则迎来集体反弹。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-16.html#art-7">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h2>🌍 国际时政与全球要闻</h2>
+<h3>俄乌冲突爆发以来最大规模战俘交换在白俄罗斯启动</h3>
+<p><img alt="俄乌冲突爆发以来最大规模战俘交换在白俄罗斯启动" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg" /><br />
+俄罗斯与乌克兰在白俄罗斯边境展开了战争爆发以来最大规模的战俘交换。首日双方各有500人获释，预计本次整体交换人数将超过3000人，许多历经多年苦难的士兵终于踏上归途。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-16.html#art-8">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>达芬奇名作《最后的晚餐》将上调门票价格并升级扩容</h3>
+<p><img alt="达芬奇名作《最后的晚餐》将上调门票价格并升级扩容" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bde/live/fe0f1160-f8b7-11f1-906a-7134ca70d12f.jpg" /><br />
+收藏达芬奇旷世名作《最后的晚餐》的米兰圣玛丽亚感恩教堂博物馆宣布，自1月1日起将门票价格上调67%至25欧元，同时将单次参观人数上限小幅提升，相关资金将用于壁画修复与展馆数字化改造。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-16.html#art-9">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>美国总统特朗普同意在对BBC的100亿美元诽谤诉讼中宣誓作证</h3>
+<p><img alt="美国总统特朗普同意在对BBC的100亿美元诽谤诉讼中宣誓作证" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg" /><br />
+美国总统特朗普与其法律团队达成协议，同意在对英国广播公司（BBC）提起的100亿美元名誉侵权诉讼中于1月19日开始接受为期7小时的宣誓证词盘问，该案将于2027年5月正式开庭审理。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-16.html#art-10">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h2>🇨🇳 国内热点与社会民生</h2>
+<h3>AI漫剧“抽卡师”：在生成盲盒里寻找灵感的年轻弄潮儿</h3>
+<p>随着AI动画与漫剧的爆红，一种名为“抽卡师”的新兴职业应运而生。这群年轻人将剧本与镜头语言转化为提示词，在海量的AI生成视频中反复筛选可用画面，在技术与审美的碰撞中寻找创作可能。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-16.html#art-11">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h3>中国斯诺克新生代集体爆发，吴宜泽赵心童改写世界版图</h3>
+<p>中国斯诺克在过去一年迎来历史性爆发时刻，00后小将吴宜泽加冕世锦赛冠军，赵心童与吴宜泽轮番登顶世界第一，多位中国选手集体闯入英锦赛四强，全面改写了世界台坛的势力版图。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-16.html#art-12">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h3>国家体育总局等部门联合推进：心血管疾病预防必须从娃娃抓起</h3>
+<p>针对青少年超重与心血管健康隐患，全国儿童青少年心血管健康调查与干预项目正深入多地校园，通过搭建国内首个数据库和体医融合模式，力求将疾病防线前移至课堂与操场。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-16.html#art-13">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h2>💡 行业深度与商业洞察</h2>
+<h3>恒尚节能拟斥资5.5亿元跨界收购金胜电子，押注固态存储第二曲线</h3>
+<p><img alt="恒尚节能拟斥资5.5亿元跨界收购金胜电子，押注固态存储第二曲线" src="https://images.tmtpost.com/uploads/images/2026/12/9427714b80400bc2dea883d93ee640e3_1797346784.png" /><br />
+幕墙主业面临失速压力的恒尚节能更新重大资产重组方案，拟以5.50亿元现金加股份方式收购深圳市金胜电子科技有限公司100%股权，正式切入存储器研发制造赛道。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-16.html#art-14">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
+<h3>184页智库报告深度拆解：从中美算力布局看全球AI供应链博弈</h3>
+<p><img alt="184页智库报告深度拆解：从中美算力布局看全球AI供应链博弈" src="https://images.tmtpost.com/uploads/images/2026/12/82b4bd943fe017638b593298738dd6b3_1797343014.png" /><br />
+华盛顿智库发布的《中美AI算力净评估》报告从逻辑芯片的生产、装机和调用三大环节，系统对比了中美两国的算力布局与供应链现状，揭示了出口管制四年来全球算力流动的真实版图。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-16.html#art-15">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
+<h2>🔍 本期播客深度拆解话题</h2>
+<ol>
+<li>大模型“可解释性”与安全审计商业化爆发</li>
+<li>中美AI算力净评估与全球硬件生态博弈</li>
+<li>决策模型（Decision Models）崛起：AI效率革命的新赛道</li>
+</ol>]]></content:encoded>
+      <enclosure url="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-16.mp3" length="13920380" type="audio/mpeg" />
+      <itunes:duration>00:14:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/cover.jpg" />
+    </item>
     <item>
       <title>赛博豆浆油条 | 12月15日：AI代码生成视频大爆发与全球监管博弈</title>
       <link>https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-15.html</link>
