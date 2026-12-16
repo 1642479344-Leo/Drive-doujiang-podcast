@@ -9,7 +9,7 @@
     <atom:link href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description><![CDATA[每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，配早咖啡风片头与温暖氛围铺底，陪伴通勤路上的 15–20 分钟。]]></description>
-    <lastBuildDate>Tue, 15 Dec 2026 23:43:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:56:16 +0000</lastBuildDate>
     <itunes:subtitle>阿乐的每日晨间深度新闻播客</itunes:subtitle>
     <itunes:author>阿乐 &amp; AI 晨间编辑部</itunes:author>
     <itunes:summary>每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，配早咖啡风片头与温暖氛围铺底，陪伴通勤路上的 15–20 分钟。</itunes:summary>
@@ -28,6 +28,89 @@
     <itunes:category text="News">
       <itunes:category text="Daily News" />
     </itunes:category>
+    <item>
+      <title>赛博豆浆油条 | 12月17日：谷歌推出Titanium网络安全模型与《复联5》口碑滑铁卢</title>
+      <link>https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-17.html</link>
+      <guid isPermaLink="false">cyber-doujiang-2026-12-17</guid>
+      <pubDate>Wed, 16 Dec 2026 22:56:16 +0000</pubDate>
+      <description><![CDATA[今日聚焦谷歌发布网络安全前沿模型Titanium、美多州总检察长联手起诉AI巨头、银行业遭遇历史性连续下跌及《复联5》烂番茄口碑开局失利等全球重大商业与科技动态。]]></description>
+      <itunes:summary>今日聚焦谷歌发布网络安全前沿模型Titanium、美多州总检察长联手起诉AI巨头、银行业遭遇历史性连续下跌及《复联5》烂番茄口碑开局失利等全球重大商业与科技动态。</itunes:summary>
+      <content:encoded><![CDATA[<h2>📋 今日三大核心看点</h2>
+<ul>
+<li>🤖 谷歌正式发布专为网络安全打造的前沿大模型Titanium，在多项关键漏洞挖掘基准测试中超越同行。</li>
+<li>💼 华尔街银行业创下历史性连跌纪录陷入熊市，叠加收益率曲线平坦化与网络安全隐患引发市场深切担忧。</li>
+<li>🌍 联合国4名维和人员在叙利亚南部戈兰 Heights 遭以色列炮击身亡，引发国际社会强烈谴责。</li>
+</ul>
+<h2>🤖 科技与 AI 动态</h2>
+<h3>谷歌发布专为网络安全打造的前沿大模型Titanium</h3>
+<p><img alt="谷歌发布专为网络安全打造的前沿大模型Titanium" src="https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024" /><br />
+谷歌于周三向部分合作伙伴组织推出了首个专注于网络安全的前沿大模型Titanium。该模型在七大安全领域表现优异，并在短时间内协助研究人员在互联网关键系统中发现了上百个零日漏洞。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-17.html#art-1">📖 点击阅读详细中文全文</a> · 来源：TechCrunch AI</p>
+<h3>美多州总检察长联合起诉全球多国AI巨头</h3>
+<p><img alt="美多州总检察长联合起诉全球多国AI巨头" src="https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692" /><br />
+由美国四州总检察长组成的跨党派联盟于周三对Alphabet、OpenAI、Meta及多家中国AI企业提起诉讼，试图利用现有的几十年历史的普通法和隐私法律来对高风险前沿AI进行司法限制。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-17.html#art-2">📖 点击阅读详细中文全文</a> · 来源：TechCrunch AI</p>
+<h3>英伟达CEO黄仁勋深陷国家安全与高层人事风波</h3>
+<p><img alt="英伟达CEO黄仁勋深陷国家安全与高层人事风波" src="https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024" /><br />
+英伟达联合创始人兼CEO黄仁勋近期因私生活丑闻及其关联的跨国AI供应链安全问题引发关注。美国官员怀疑其涉事对象涉及中国间谍，目前司法部已介入相关联邦调查。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-17.html#art-3">📖 点击阅读详细中文全文</a> · 来源：TechCrunch AI</p>
+<h2>💼 财经与商业</h2>
+<h3>优步股价盘中创下新低但尾盘逆势止住九连跌</h3>
+<p><img alt="优步股价盘中创下新低但尾盘逆势止住九连跌" src="https://image.cnbcfm.com/api/v1/image/108481736-1793295481069-gettyimages-2288234385-UBER_EARNS.jpeg?v=1793295507&amp;w=1920&amp;h=1080" /><br />
+受Waymo和特斯拉机器人出租车业务快速扩张的竞争压力打击，优步股价近日遭遇连续下挫。不过在周三盘中触及两年多低点后，该股尾盘反弹勉强终结了历史性的九连跌纪录。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-17.html#art-4">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>美银行业遭遇历史性连跌并正式滑入熊市区间</h3>
+<p><img alt="美银行业遭遇历史性连跌并正式滑入熊市区间" src="https://image.cnbcfm.com/api/v1/image/108571020-1797457475395-108571020-17973516232026-12-15t161341z_1453464073_rc2d8paiarh0_rtrmadp_0_usa-stocks.jpeg?v=1797457496&amp;w=1920&amp;h=1080" /><br />
+美国银行板块近期遭遇持续大跌，SPDR标普银行ETF创下连续12个交易日下跌的纪录并陷入熊市。收益率曲线平坦化与严峻的网络安全隐患成为压垮行业的两大核心担忧。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-17.html#art-5">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>嘉信理财旗下Thinkorswim交易平台突发故障</h3>
+<p><img alt="嘉信理财旗下Thinkorswim交易平台突发故障" src="https://image.cnbcfm.com/api/v1/image/107208281-1678799381376-gettyimages-1248203645-AFP_33BA7HL.jpeg?v=1679069068&amp;w=1920&amp;h=1080" /><br />
+美国知名在线券商嘉信理财旗下的桌面端交易平台Thinkorswim在周三发生技术故障。事件发生在近期多行业频繁遭遇系统中断的背景下，引发了市场对金融科技基础设施稳定性的审视。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-17.html#art-6">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h2>🌍 国际时政与全球要闻</h2>
+<h3>拉脱维亚一名安全警卫因替俄罗斯间谍被判重刑</h3>
+<p><img alt="拉脱维亚一名安全警卫因替俄罗斯间谍被判重刑" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5278/live/b9e8a270-f98a-11f1-b462-6bbda1ac84cb.png" /><br />
+拉脱维亚里加地方法院于周三对一名名为 Igors Andrejevs 的安全警卫作出判决，因其向俄罗斯联邦安全局搜集并传递边境与军事防务情报，被判处近九年有期徒刑。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-17.html#art-7">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>美国最高法院将审理特朗普有关诽谤案豁免权的申诉</h3>
+<p><img alt="美国最高法院将审理特朗普有关诽谤案豁免权的申诉" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg" /><br />
+美国最高法院于周三同意审理美国总统特朗普针对作家E·让·卡罗尔胜诉案提出的上诉请求。司法部依据联邦法律主张联邦雇员在职期间享有免受个人民事诉讼的豁免权。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-17.html#art-8">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>四名联合国维和人员在叙利亚南部遭以色列炮击身亡</h3>
+<p><img alt="四名联合国维和人员在叙利亚南部遭以色列炮击身亡" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg" /><br />
+联合国驻叙利亚南部的尼泊尔籍维和部队营地周三遭到以色列军队的炮火袭击，造成4名维和人员不幸身亡、12人受伤。以色列政府随后向尼泊尔表达了“深切遗憾”，称这是一次“无意”的误击。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-17.html#art-9">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h2>🇨🇳 国内热点与社会民生</h2>
+<h3>反弹道导弹联盟会议在巴黎举行并推进联合防御计划</h3>
+<p>“反弹道导弹联盟”会议于周三在巴黎召开，法国总统马克龙与乌克兰总统泽连斯基举行会谈，共同推进旨在减少对美依赖的欧洲一体化导弹防御系统，并宣布首款联合研发拦截系统将于明年初测试。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-17.html#art-10">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h3>英国11月CPI同比上涨3.6%且央行加息预期仍存</h3>
+<p>英国国家统计局公布的最新数据显示，英国11月消费者价格指数（CPI）同比涨幅持平于3.6%。尽管通胀涨幅未超预期，但受能源资费上调滞后效应影响，市场普遍预计英国央行仍将维持加息周期。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-17.html#art-11">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h3>俄乌两国在白俄罗斯边境展开为期两天的大规模换俘行动</h3>
+<p>俄罗斯与乌克兰在白俄罗斯戈梅利州边境完成了迄今为止规模最大的被俘军人交换行动。在阿联酋和美国的人道主义斡旋下，双方在两天内各自互换了1002名军人。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-17.html#art-12">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h2>💡 行业深度与商业洞察</h2>
+<h3>台积电创办人张忠谋谈AI：称其绝非泡沫但需严加控制</h3>
+<p><img alt="台积电创办人张忠谋谈AI：称其绝非泡沫但需严加控制" src="https://images.tmtpost.com/uploads/images/2026/12/d2025969d7ae5331ba7a080976d5163d_1797430221.png" /><br />
+台积电创办人张忠谋在近期的一档商业访谈中表示，人工智能绝非泡沫，将长期改变世界。但他同时警告称，AI不同于静态的智能手机，其具备自行扩张的能力，是人类必须加以控制的技术。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-17.html#art-13">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
+<h3>《复仇者联盟5》首批口碑出炉并遭遇烂番茄滑铁卢</h3>
+<p><img alt="《复仇者联盟5》首批口碑出炉并遭遇烂番茄滑铁卢" src="https://s3.ifanr.com/wp-content/uploads/2026/12/download.jpg" /><br />
+备受瞩目的漫威大片《复联5》于今日正式登陆院线，然而海外媒体的首批评分却令人大跌眼镜。电影在Metacritic仅获41分，在烂番茄上更以50%的新鲜度开局，创下该系列历史最差口碑记录。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-17.html#art-14">📖 点击阅读详细中文全文</a> · 来源：爱范儿</p>
+<h2>🔍 本期播客深度拆解话题</h2>
+<ol>
+<li>谷歌推出Titanium安全大模型：AI进入网络攻防实战新阶段</li>
+<li>美国多州总检察长联合对阵全球AI巨头：无需新法即可进行监管</li>
+<li>《复仇者联盟5》口碑遭遇滑铁卢：漫威电影宇宙的创作危机能否逆转</li>
+</ol>]]></content:encoded>
+      <enclosure url="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-17.mp3" length="12411961" type="audio/mpeg" />
+      <itunes:duration>00:12:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/cover.jpg" />
+    </item>
     <item>
       <title>赛博豆浆油条 | 12月16日：OpenAI安全审计商获20亿美元估值，谷歌推出Gemini Decision 2</title>
       <link>https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-16.html</link>
