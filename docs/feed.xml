@@ -9,7 +9,7 @@
     <atom:link href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description><![CDATA[每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，配早咖啡风片头与温暖氛围铺底，陪伴通勤路上的 15–20 分钟。]]></description>
-    <lastBuildDate>Thu, 17 Dec 2026 22:55:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:56:39 +0000</lastBuildDate>
     <itunes:subtitle>阿乐的每日晨间深度新闻播客</itunes:subtitle>
     <itunes:author>阿乐 &amp; AI 晨间编辑部</itunes:author>
     <itunes:summary>每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，配早咖啡风片头与温暖氛围铺底，陪伴通勤路上的 15–20 分钟。</itunes:summary>
@@ -28,6 +28,88 @@
     <itunes:category text="News">
       <itunes:category text="Daily News" />
     </itunes:category>
+    <item>
+      <title>赛博豆浆油条 | 12月19日：美反垄断严打逆向并购与 Anthropic 市值突破两万亿</title>
+      <link>https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-19.html</link>
+      <guid isPermaLink="false">cyber-doujiang-2026-12-19</guid>
+      <pubDate>Fri, 18 Dec 2026 22:56:39 +0000</pubDate>
+      <description><![CDATA[今日聚焦美反垄断机构将审查“逆向并购”、Anthropic 市值冲破 2 万亿美元大关、地平线发布征程 7P 智驾芯片及全球多地政治与科技大事件。]]></description>
+      <itunes:summary>今日聚焦美反垄断机构将审查“逆向并购”、Anthropic 市值冲破 2 万亿美元大关、地平线发布征程 7P 智驾芯片及全球多地政治与科技大事件。</itunes:summary>
+      <content:encoded><![CDATA[<h2>📋 今日三大核心看点</h2>
+<ul>
+<li>🤖 美国 FTC 与司法部联合发布政策声明，明确将“逆向并购”纳入反垄断审查，打击科技巨头通过收购初创企业人才和技术的规避行为。</li>
+<li>💼 人工智能独角兽 Anthropic 股价大涨 12%，市值首次历史性突破 2 万亿美元大关，即将正式加盟纳斯达克 100 指数。</li>
+<li>🚗 地平线在 2026 技术生态大会上正式公布面向 L4 级自动驾驶的超级计算平台征程 7P，首发搭载第四代 BPU 黎曼架构。</li>
+</ul>
+<h2>🤖 科技与 AI 动态</h2>
+<h3>美反垄断机构重拳出击：将“逆向并购”纳入严格反垄断审查</h3>
+<p><img alt="美反垄断机构重拳出击：将“逆向并购”纳入严格反垄断审查" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" /><br />
+美国联邦贸易委员会（FTC）与司法部联合发布政策声明，宣布将科技巨头常见的“逆向并购”交易纳入反垄断法报告范围，违者将面临法律诉讼。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-19.html#art-1">📖 点击阅读详细中文全文</a> · 来源：The Verge</p>
+<h3>数字权益组织 EFF 施压 Google：要求开放搜索引擎 AI 开关并推出移除插件</h3>
+<p><img alt="数字权益组织 EFF 施压 Google：要求开放搜索引擎 AI 开关并推出移除插件" src="https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644" /><br />
+数字权机构 EFF 呼吁 Google 允许所有用户关闭搜索中的 AI 功能，并推出名为“Just the Links”的浏览器扩展程序以抵制垄断生态。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-19.html#art-2">📖 点击阅读详细中文全文</a> · 来源：TechCrunch AI</p>
+<h3>GTA 6 跨平台移植迎重大突破：社区测试显示已可在 Linux 下以 30 FPS 运行</h3>
+<p><img alt="GTA 6 跨平台移植迎重大突破：社区测试显示已可在 Linux 下以 30 FPS 运行" src="https://portwatch-vi.xyz/assets/img/social-miami.jpg" /><br />
+通过社区 PortWatch Lab 的持续努力与重编译技术，泄漏的 Xbox Series 版本 GTA 6 取得关键进展，在 Linux 中实现 30 帧流畅游玩。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-19.html#art-3">📖 点击阅读详细中文全文</a> · 来源：Hacker News Frontpage</p>
+<h2>💼 财经与商业</h2>
+<h3>美商务部长卢特尼克国会听证会后过关，预测市场显示其离任概率大跌</h3>
+<p><img alt="美商务部长卢特尼克国会听证会后过关，预测市场显示其离任概率大跌" src="https://image.cnbcfm.com/api/v1/image/108573189-1797517402833-gettyimages-2310358544-1r5_9380_akedogny.jpeg?v=1797632135&amp;w=1920&amp;h=1080" /><br />
+美国商务部长霍华德·卢特尼克在参议院金融委员会作证后表现获得总统支持，预测市场上其离任概率由超 60% 显著下降至 41%。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-19.html#art-4">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>Anthropic 股价大涨 12%：市值历史性突破 2 万亿美元大关</h3>
+<p><img alt="Anthropic 股价大涨 12%：市值历史性突破 2 万亿美元大关" src="https://image.cnbcfm.com/api/v1/image/108555352-1797630502350-108555352-17951019042026-11-19t145814z_563319887_rc21roaktnjs_rtrmadp_0_anthropic-ipo-debut.jpeg?v=1797630527&amp;w=1920&amp;h=1080" /><br />
+人工智能领头羊 Anthropic 股价周五收盘暴涨 12%，市值历史性跨越 2 万亿美元门槛，并即将在周一正式加盟纳斯达克 100 指数。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-19.html#art-5">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>美加贸易战余波：罗切斯特市与门罗县起诉特朗普强改安大略湖湖名</h3>
+<p><img alt="美加贸易战余波：罗切斯特市与门罗县起诉特朗普强改安大略湖湖名" src="https://image.cnbcfm.com/api/v1/image/108355317-1787852608562-gettyimages-2292329573-ah809861_6cwg5dha.jpeg?v=1797630358&amp;w=1920&amp;h=1080" /><br />
+纽约州罗切斯特市和门罗县正式提起联邦诉讼，要求撤销特朗普此前将安大略湖单方面更名为“美利坚湖”的行政令。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-19.html#art-6">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>美商务部因芯片违规制裁巨头：将 Megaspeed 印尼及 47 家实体列入黑名单</h3>
+<p><img alt="美商务部因芯片违规制裁巨头：将 Megaspeed 印尼及 47 家实体列入黑名单" src="https://image.cnbcfm.com/api/v1/image/108573348-1797523817920-gettyimages-2309659105-LUTNICK_NVIDIA_SENATE.jpeg?v=1797628399&amp;w=1920&amp;h=1080" /><br />
+继国会听证会后，美国商务部以国家安全为由将 47 家公司列入贸易黑名单，其中包括陷入芯片走私调查的 Megaspeed 印尼分公司。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-19.html#art-7">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h2>🌍 国际时政与全球要闻</h2>
+<h3>刺杀美国健保高管案宣判：路易吉·曼吉奥尼被判联邦监狱监禁 35 年以上</h3>
+<p><img alt="刺杀美国健保高管案宣判：路易吉·曼吉奥尼被判联邦监狱监禁 35 年以上" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg" /><br />
+轰动全美的联合健康高管布赖恩·汤普森谋杀案宣判，被告路易吉·曼吉奥尼因跟踪与杀人罪名被判处逾 35 年联邦监禁及五年监督释放。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-19.html#art-8">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>克里米亚大桥再遭乌军无人机袭击：公路段受损但铁路交通已迅速恢复</h3>
+<p><img alt="克里米亚大桥再遭乌军无人机袭击：公路段受损但铁路交通已迅速恢复" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg" /><br />
+俄罗斯任命的克里米亚官员证实大桥夜间遭到乌军无人机袭击，交通运输部表示虽然存在风险但关键铁路桥面经抢修已恢复运行。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-19.html#art-9">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>智利致命野火案宣判：七名前消防员与林业官员被重判 20 至 38 年监禁</h3>
+<p><img alt="智利致命野火案宣判：七名前消防员与林业官员被重判 20 至 38 年监禁" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png" /><br />
+智利瓦尔帕赖索法院对导致 138 人死亡的特大森林纵火案作出判决，七名涉案前消防员与官员因蓄意纵火和有组织犯罪获刑。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-19.html#art-10">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>蕾哈娜洛杉矶豪宅遭遇枪击案：解封证词披露其惊恐瞬间与枪手谋杀指控</h3>
+<p><img alt="蕾哈娜洛杉矶豪宅遭遇枪击案：解封证词披露其惊恐瞬间与枪手谋杀指控" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg" /><br />
+新解封的法庭大陪审团证词披露了流行天后蕾哈娜在洛杉矶豪宅遭遇恶性枪击时的惊险细节，一名 36 岁女性嫌疑人已被指控谋杀未遂。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-19.html#art-11">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h2>🇨🇳 国内热点与社会民生</h2>
+<h3>我国成功发射遥感五十号 05 星：长征六号改运载火箭顺利完成既定任务</h3>
+<p>太原卫星发射中心使用长征六号改运载火箭，成功将遥感五十号 05 星发射升空并顺利进入预定轨道，主要用于国土普查与防灾减灾。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-19.html#art-12">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h3>CBA 常规赛第 15 轮：山西汾酒队主场大胜吉林队，稳居联赛积分榜第三位</h3>
+<p>2026-2027 赛季 CBA 常规赛第 15 轮激战正酣，山西汾酒男篮主场以 106 比 81 击败吉林长白山恩都里队，豪取赛季第 11 场胜利。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-19.html#art-13">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h3>抗议日方新版安保文件：韩国外交部与国防部严正召见日本驻韩高级外交官</h3>
+<p>韩国政府对日本内阁正式通过新版“安保三文件”再次宣称独岛主权表示强烈抗议，分别紧急召见日本驻韩总括公使与防卫武官。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-19.html#art-14">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h2>🔍 本期播客深度拆解话题</h2>
+<ol>
+<li>美反垄断新政：FTC 与司法部出手剑指科技巨头“逆向并购”</li>
+<li>Anthropic 市值首破 2 万亿美元：AI 基础架构与企业级商业化迎来新里程碑</li>
+<li>智驾芯片暗战升级：地平线发布征程 7P 冲刺 L4 与千公里接管</li>
+</ol>]]></content:encoded>
+      <enclosure url="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-19.mp3" length="11425574" type="audio/mpeg" />
+      <itunes:duration>00:11:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/cover.jpg" />
+    </item>
     <item>
       <title>赛博豆浆油条 | 12月18日：美参院推翻否决通过爱泼斯坦档案法案</title>
       <link>https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-18.html</link>
