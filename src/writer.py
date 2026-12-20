@@ -92,7 +92,7 @@ def extract_json_payload(raw_text: str) -> Any:
         text = fenced.group(1).strip()
 
     try:
-        return json.loads(text)
+        return json.loads(text, strict=False)
     except json.JSONDecodeError:
         pass
 
@@ -110,7 +110,71 @@ def extract_json_payload(raw_text: str) -> Any:
 
     snippet = text[start : end + 1]
     snippet = re.sub(r",\s*([}\]])", r"\1", snippet)
-    return json.loads(snippet)
+    return json.loads(snippet, strict=False)
+
+
+def extract_dialogue_fallback(raw_text: str) -> List[Dict[str, str]]:
+    """当阶段二 JSON 局部畸形时，按对象字段正则抢救有效双人对话轮次。"""
+    pattern = re.compile(
+        r'"speaker"\s*:\s*"([^"]+)"\s*,\s*"section"\s*:\s*"([^"]*)"\s*,\s*"text"\s*:\s*"((?:\\.|[^"\\])*)"',
+        re.DOTALL,
+    )
+    salvaged: List[Dict[str, str]] = []
+    for match in pattern.finditer(raw_text or ""):
+        speaker, section, raw_val = match.group(1), match.group(2), match.group(3)
+        try:
+            decoded = json.loads(f'"{raw_val}"', strict=False)
+        except json.JSONDecodeError:
+            decoded = raw_val.replace('\\"', '"').replace("\\n", " ")
+        if decoded.strip():
+            salvaged.append(
+                {
+                    "speaker": speaker.strip(),
+                    "section": section.strip() or "正片",
+                    "text": decoded.strip(),
+                }
+            )
+    return salvaged
+
+
+def build_fallback_dialogue_from_articles(
+    opening_greeting: str,
+    highlights: List[str],
+    articles: List[ArticleCard],
+) -> List[DialogueLine]:
+    """最终兜底：若阶段二多次重试仍失败，直接用阶段一已生成的中文图文稿组装双人播报。"""
+    lines: List[DialogueLine] = [
+        DialogueLine(speaker="host_a", section="开场问候", text=sanitize_for_tts(opening_greeting)),
+        DialogueLine(
+            speaker="host_b",
+            section="开场问候",
+            text=sanitize_for_tts(
+                "早安阿乐，我是油条！今天为你精选了"
+                + f"{len(articles)}条重点新闻，先快速过一遍今日核心看点："
+                + "；".join(highlights[:3])
+                + "。接下来我们逐条展开。"
+            ),
+        ),
+    ]
+    for idx, art in enumerate(articles):
+        speaker = "host_a" if idx % 2 == 0 else "host_b"
+        body = sanitize_for_tts(f"{art.title}。{art.full_text or art.summary}")
+        if body:
+            lines.append(
+                DialogueLine(
+                    speaker=speaker,
+                    section=art.category_name or "今日要闻",
+                    text=body,
+                )
+            )
+    lines.append(
+        DialogueLine(
+            speaker="host_a",
+            section="晨间收尾",
+            text="以上就是今天的赛博豆浆油条晨间播报，祝阿乐今天开车注意安全，工作顺利，我们明天见。",
+        )
+    )
+    return lines
 
 
 class LLMClient:
@@ -148,7 +212,13 @@ class LLMClient:
 
         logger.info("已初始化 LLM 客户端: provider=%s, model=%s", self.provider, self.model)
 
-    def complete(self, system_prompt: str, user_prompt: str, max_tokens: int = 8192) -> str:
+    def complete(
+        self,
+        system_prompt: str,
+        user_prompt: str,
+        max_tokens: int = 8192,
+        expect_json: bool = True,
+    ) -> str:
         max_attempts = 4
         last_err: Optional[Exception] = None
         for attempt in range(1, max_attempts + 1):
@@ -158,14 +228,17 @@ class LLMClient:
                     from google.genai import types  # type: ignore
 
                     client = genai.Client(api_key=self.api_key)
+                    config_kwargs: Dict[str, Any] = {
+                        "system_instruction": system_prompt,
+                        "temperature": 0.5,
+                        "max_output_tokens": max_tokens,
+                    }
+                    if expect_json:
+                        config_kwargs["response_mime_type"] = "application/json"
                     response = client.models.generate_content(
                         model=self.model,
                         contents=user_prompt,
-                        config=types.GenerateContentConfig(
-                            system_instruction=system_prompt,
-                            temperature=0.5,
-                            max_output_tokens=max_tokens,
-                        ),
+                        config=types.GenerateContentConfig(**config_kwargs),
                     )
                     return response.text or ""
 
@@ -201,6 +274,52 @@ class LLMClient:
                 )
                 time.sleep(wait_sec)
         raise RuntimeError(f"LLM 调用重试失败: {last_err}")
+
+
+def _complete_json_with_retry(
+    client: Any,
+    system_prompt: str,
+    user_prompt: str,
+    max_tokens: int,
+    stage_name: str,
+    salvage_fn: Any = None,
+    max_attempts: int = 3,
+) -> Any:
+    """调用 LLM 并解析 JSON；若模型偶发输出畸形 JSON，自动重试并在最后一次尝试正则抢救。"""
+    last_err: Optional[Exception] = None
+    last_raw = ""
+    for attempt in range(1, max_attempts + 1):
+        prompt = user_prompt
+        if attempt > 1:
+            prompt = (
+                user_prompt
+                + "\n\n【格式纠错提醒】上一次输出包含非法 JSON 语法（如未转义双引号），"
+                "本次请务必输出严格合法的 JSON，字符串内部的引号请改用中文引号「」或正确转义。"
+            )
+        last_raw = client.complete(system_prompt, prompt, max_tokens=max_tokens)
+        try:
+            return extract_json_payload(last_raw)
+        except (json.JSONDecodeError, ValueError) as exc:
+            last_err = exc
+            logger.warning(
+                "%s JSON 解析失败 (第 %d/%d 次): %s",
+                stage_name,
+                attempt,
+                max_attempts,
+                exc,
+            )
+            if salvage_fn is not None and attempt == max_attempts:
+                salvaged = salvage_fn(last_raw)
+                if salvaged and len(salvaged) >= 4:
+                    logger.warning(
+                        "%s 启用正则抢救，成功提取 %d 条有效对话。",
+                        stage_name,
+                        len(salvaged),
+                    )
+                    return salvaged
+            if attempt < max_attempts:
+                time.sleep(3 * attempt)
+    raise ValueError(f"{stage_name} JSON 解析在 {max_attempts} 次尝试后仍失败: {last_err}")
 
 
 def _prepare_indexed_candidates(
@@ -370,8 +489,13 @@ def generate_episode_script(
 }}
 """
     logger.info("阶段一：正在调用 LLM 生成中文大标题、核心摘要与详细中文全文...")
-    stage1_raw = client.complete(stage1_system, stage1_user, max_tokens=16384)
-    stage1_data = extract_json_payload(stage1_raw)
+    stage1_data = _complete_json_with_retry(
+        client=client,
+        system_prompt=stage1_system,
+        user_prompt=stage1_user,
+        max_tokens=16384,
+        stage_name="阶段一",
+    )
 
     episode_title = str(
         stage1_data.get("episode_title") or f"赛博豆浆油条 | {date_zh} 晨间早报"
@@ -467,25 +591,41 @@ def generate_episode_script(
 ]
 """
     logger.info("阶段二：正在调用 LLM 生成 15–20 分钟双人对话播客逐字稿...")
-    stage2_raw = client.complete(stage2_system, stage2_user, max_tokens=12000)
-    stage2_data = extract_json_payload(stage2_raw)
-    if isinstance(stage2_data, dict):
-        stage2_data = stage2_data.get("dialogue") or stage2_data.get("script") or []
-    if not isinstance(stage2_data, list) or not stage2_data:
-        raise ValueError("阶段二未返回有效的双人对话数组")
+    try:
+        stage2_data = _complete_json_with_retry(
+            client=client,
+            system_prompt=stage2_system,
+            user_prompt=stage2_user,
+            max_tokens=12000,
+            stage_name="阶段二",
+            salvage_fn=extract_dialogue_fallback,
+        )
+        if isinstance(stage2_data, dict):
+            stage2_data = stage2_data.get("dialogue") or stage2_data.get("script") or []
+        if not isinstance(stage2_data, list) or not stage2_data:
+            raise ValueError("阶段二未返回有效的双人对话数组")
 
-    parsed_lines: List[DialogueLine] = []
-    for entry in stage2_data:
-        if not isinstance(entry, dict):
-            continue
-        speaker_raw = str(entry.get("speaker", "host_a")).strip().lower()
-        speaker = "host_b" if speaker_raw in ("host_b", "b", "油条") else "host_a"
-        section = str(entry.get("section", "正片")).strip() or "正片"
-        text = sanitize_for_tts(str(entry.get("text", "")))
-        if text:
-            parsed_lines.append(DialogueLine(speaker=speaker, section=section, text=text))
+        parsed_lines: List[DialogueLine] = []
+        for entry in stage2_data:
+            if not isinstance(entry, dict):
+                continue
+            speaker_raw = str(entry.get("speaker", "host_a")).strip().lower()
+            speaker = "host_b" if speaker_raw in ("host_b", "b", "油条") else "host_a"
+            section = str(entry.get("section", "正片")).strip() or "正片"
+            text = sanitize_for_tts(str(entry.get("text", "")))
+            if text:
+                parsed_lines.append(DialogueLine(speaker=speaker, section=section, text=text))
 
-    final_dialogue = enforce_opening_greeting(parsed_lines, opening_greeting)
+        if len(parsed_lines) < 4:
+            raise ValueError(f"阶段二有效对话轮次过少 ({len(parsed_lines)})")
+        final_dialogue = enforce_opening_greeting(parsed_lines, opening_greeting)
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("阶段二 JSON 多次重试仍失败，自动启用阶段一中文稿兜底播报: %s", exc)
+        final_dialogue = build_fallback_dialogue_from_articles(
+            opening_greeting=opening_greeting,
+            highlights=highlights,
+            articles=articles,
+        )
     episode = EpisodeScript(
         date_str=date_str,
         episode_title=episode_title,

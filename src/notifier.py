@@ -292,3 +292,62 @@ def notify_wechat(
             logger.error("PushPlus 推送异常: %s", exc)
 
     return sent_any
+
+
+def notify_failure(
+    reason: str,
+    run_url: str,
+    podcast_title: str,
+    site_base_url: str = "",
+) -> bool:
+    """流水线运行失败时推送告警到手机，避免静默断更。"""
+    bark_url = os.getenv("BARK_URL", "").strip()
+    pushplus_token = os.getenv("PUSHPLUS_TOKEN", "").strip()
+    serverchan_key = os.getenv("SERVERCHAN_KEY", "").strip()
+
+    if not bark_url and is_bark_value(pushplus_token):
+        bark_url = pushplus_token
+        pushplus_token = ""
+    if not bark_url and is_bark_value(serverchan_key):
+        bark_url = serverchan_key
+        serverchan_key = ""
+
+    title = f"⚠️ {podcast_title}今日生成异常"
+    body = f"原因：{reason}\n点击查看 GitHub Actions 日志并可一键重跑。"
+    md_content = f"### {title}\n\n- **原因**：{reason}\n"
+    if run_url:
+        md_content += f"- **排查日志**：[点此查看本次运行记录]({run_url})\n"
+
+    base = site_base_url.rstrip("/")
+    cover_url = f"{base}/cover.jpg" if base else ""
+    sent_any = False
+
+    if bark_url:
+        try:
+            sent_any = (
+                send_bark(
+                    bark_raw=bark_url,
+                    title=title,
+                    body=body,
+                    page_url=run_url or (f"{base}/" if base else ""),
+                    icon_url=cover_url,
+                    group=podcast_title,
+                )
+                or sent_any
+            )
+        except Exception as exc:  # noqa: BLE001
+            logger.error("Bark 失败告警发送异常: %s", exc)
+
+    if serverchan_key:
+        try:
+            sent_any = send_serverchan(serverchan_key, title, md_content) or sent_any
+        except Exception as exc:  # noqa: BLE001
+            logger.error("Server酱 失败告警发送异常: %s", exc)
+
+    if pushplus_token:
+        try:
+            sent_any = send_pushplus(pushplus_token, title, md_content) or sent_any
+        except Exception as exc:  # noqa: BLE001
+            logger.error("PushPlus 失败告警发送异常: %s", exc)
+
+    return sent_any

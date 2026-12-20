@@ -79,3 +79,14 @@ jobs:
         run: |
           sleep 30
           python -m src.main --push-only
+
+      - name: Notify mobile on workflow failure
+        if: ${{ failure() && inputs.skip_push != true }}
+        env:
+          BARK_URL: ${{ secrets.BARK_URL }}
+          PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
+          SERVERCHAN_KEY: ${{ secrets.SERVERCHAN_KEY }}
+          SITE_BASE_URL: ${{ vars.SITE_BASE_URL }}
+          GITHUB_RUN_URL: "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+        run: |
+          python -m src.main --notify-failure --failure-reason "每日播客云端生成步骤报错，未完成今日推送"

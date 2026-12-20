@@ -30,9 +30,13 @@ from src.sound_design import (
 )
 from src.tts_engine import _classify_sections, split_long_text
 from src.writer import (
+    ArticleCard,
     DialogueLine,
+    _complete_json_with_retry,
+    build_fallback_dialogue_from_articles,
     build_opening_greeting,
     enforce_opening_greeting,
+    extract_dialogue_fallback,
     extract_json_payload,
     sanitize_for_tts,
 )
@@ -93,6 +97,41 @@ class TestWriterHelpers(unittest.TestCase):
         raw = '以下是输出：\n```json\n{"a": 1, "b": [1, 2,],}\n```'
         data = extract_json_payload(raw)
         self.assertEqual(data, {"a": 1, "b": [1, 2]})
+
+    def test_extract_dialogue_fallback_salvages_malformed_json(self) -> None:
+        broken = (
+            '[{"speaker": "host_a", "section": "开场问候", "text": "早安阿乐"},\n'
+            '{"speaker": "host_b", "section": "科技", "text": "第一条科技新闻"},\n'
+            '{broken_unquoted_key: 123},\n'
+            '{"speaker": "host_a", "section": "财经", "text": "第二条财经新闻"},\n'
+            '{"speaker": "host_b", "section": "收尾", "text": "明天见"}]'
+        )
+        salvaged = extract_dialogue_fallback(broken)
+        self.assertEqual(len(salvaged), 4)
+        self.assertEqual(salvaged[0]["speaker"], "host_a")
+        self.assertEqual(salvaged[3]["text"], "明天见")
+
+    def test_complete_json_with_retry_recovers_on_second_attempt(self) -> None:
+        class FlakyClient:
+            def __init__(self) -> None:
+                self.calls = 0
+
+            def complete(self, sys_p: str, usr_p: str, max_tokens: int = 1000) -> str:
+                self.calls += 1
+                if self.calls == 1:
+                    return '[{bad_json: "oops"}]'
+                return '[{"speaker": "host_a", "section": "开场", "text": "成功"}]'
+
+        fc = FlakyClient()
+        result = _complete_json_with_retry(fc, "s", "u", 1000, "test", max_attempts=3)
+        self.assertEqual(fc.calls, 2)
+        self.assertEqual(result[0]["text"], "成功")
+
+    def test_build_fallback_dialogue_from_articles(self) -> None:
+        art = ArticleCard("art-1", "tech_ai", "科技", "测试标题", "测试摘要", "详细正文", "", "36氪", "https://a")
+        lines = build_fallback_dialogue_from_articles("早安，阿乐", ["看点一"], [art])
+        self.assertGreaterEqual(len(lines), 4)
+        self.assertEqual(lines[0].text, "早安，阿乐")
 
 
 class TestTTSHelpers(unittest.TestCase):

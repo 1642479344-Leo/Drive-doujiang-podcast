@@ -11,7 +11,7 @@ from pathlib import Path
 from typing import Any, Dict
 
 from src.fetcher import fetch_all_news
-from src.notifier import notify_wechat
+from src.notifier import notify_failure, notify_wechat
 from src.publisher import load_manifest, publish_episode
 from src.tts_engine import synthesize_podcast_audio
 from src.writer import generate_episode_script
@@ -86,6 +86,16 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         action="store_true",
         help="仅读取 docs/episodes.json 中当日已生成的早报并执行微信推送（适合 GitHub Pages 发布后延迟推送）",
     )
+    parser.add_argument(
+        "--notify-failure",
+        action="store_true",
+        help="向手机发送今日生成失败告警（供 GitHub Actions if: failure() 步骤调用）",
+    )
+    parser.add_argument(
+        "--failure-reason",
+        default="云端定时任务执行异常，请点击查看 Actions 运行日志",
+        help="失败告警说明文案",
+    )
     return parser.parse_args(argv)
 
 
@@ -103,6 +113,16 @@ def main(argv: list[str] | None = None) -> int:
     logger.info("=== 启动《%s》流水线 | 日期: %s ===", podcast_title, date_str)
     if site_base_url:
         logger.info("站点根地址: %s", site_base_url)
+
+    if args.notify_failure:
+        run_url = os.getenv("GITHUB_RUN_URL", "").strip()
+        notify_failure(
+            reason=args.failure_reason,
+            run_url=run_url,
+            podcast_title=podcast_title,
+            site_base_url=site_base_url,
+        )
+        return 0
 
     if args.push_only:
         episodes = load_manifest(docs_dir)
