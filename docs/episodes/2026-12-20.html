@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>赛博豆浆油条 | 12月20日：AMD Venice架构与全球焦点新闻 - 赛博豆浆油条</title>
+  <style>
+:root {
+  --bg: #0f1117;
+  --card: #171a24;
+  --card-inner: #1d2230;
+  --text: #eceff4;
+  --muted: #9aa4b2;
+  --accent: #f59e0b;
+  --border: #262b3a;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.75;
+}
+.container { max-width: 760px; margin: 0 auto; padding: 20px 14px 72px; }
+a { color: #fbbf24; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.header {
+  display: flex; gap: 18px; align-items: center;
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 16px; padding: 18px; margin-bottom: 22px;
+}
+.cover { width: 92px; height: 92px; border-radius: 14px; object-fit: cover; flex-shrink: 0; }
+.title { margin: 0 0 6px; font-size: 1.4rem; }
+.subtitle { margin: 0 0 10px; color: var(--muted); font-size: 0.92rem; }
+.rss-bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.btn {
+  display: inline-block; background: var(--accent); color: #111827;
+  font-weight: 600; font-size: 0.85rem; padding: 6px 12px; border-radius: 8px;
+  border: none; cursor: pointer;
+}
+.card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 14px; padding: 18px; margin-bottom: 16px;
+}
+.sticky-player {
+  position: sticky; top: 8px; z-index: 20;
+  background: rgba(23, 26, 36, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  border-radius: 14px; padding: 14px 16px; margin-bottom: 18px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+.meta { color: var(--muted); font-size: 0.84rem; margin-bottom: 6px; }
+audio { width: 100%; margin: 8px 0 2px; height: 38px; }
+.section-heading {
+  margin: 26px 0 12px; font-size: 1.15rem; color: #fde68a;
+  display: flex; align-items: center; gap: 8px;
+}
+.news-card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 14px; padding: 18px; margin-bottom: 16px;
+  scroll-margin-top: 120px;
+}
+.news-title {
+  margin: 0 0 10px; font-size: 1.18rem; line-height: 1.45; color: #ffffff;
+}
+.news-img {
+  width: 100%; max-height: 320px; object-fit: cover;
+  border-radius: 10px; margin: 4px 0 12px; display: block;
+  background: #11141c;
+}
+.news-summary {
+  margin: 0 0 12px; color: #d5dbe5; font-size: 0.96rem;
+}
+.full-article {
+  background: var(--card-inner);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+.full-article summary {
+  cursor: pointer; font-weight: 600; color: #fbbf24;
+  font-size: 0.92rem; list-style: none; display: flex; align-items: center; justify-content: space-between;
+}
+.full-article summary::-webkit-details-marker { display: none; }
+.full-article[open] summary { margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+.full-body p { margin: 0 0 12px; font-size: 0.95rem; color: #e5e9f0; }
+.full-body p:last-child { margin-bottom: 0; }
+.source-foot {
+  margin-top: 10px; font-size: 0.8rem; color: var(--muted);
+  display: flex; justify-content: space-between; align-items: center;
+}
+.highlights ul { margin: 8px 0 0; padding-left: 20px; }
+.highlights li { margin-bottom: 6px; color: #e5e9f0; }
+.back-link { display: inline-block; margin-bottom: 14px; font-size: 0.9rem; }
+@media (max-width: 520px) {
+  .header { flex-direction: column; align-items: flex-start; }
+  .cover { width: 82px; height: 82px; }
+}
+</style>
+</head>
+<body>
+  <div class="container">
+    <a class="back-link" href="../index.html">← 返回《赛博豆浆油条》全部早报</a>
+    <div class="sticky-player">
+      <div class="meta">🎧 2026-12-20 · 双人深度播客 · 时长 16 分 37 秒</div>
+      <h1 style="margin: 0 0 6px; font-size: 1.18rem;">赛博豆浆油条 | 12月20日：AMD Venice架构与全球焦点新闻</h1>
+      <audio controls preload="metadata" src="2026-12-20.mp3"></audio>
+    </div>
+    <section class="card highlights">
+      <h2 style="margin:0;font-size:1.08rem;color:#fde68a;">📋 今日核心看点</h2>
+      <ul><li>🤖 AMD发布全新Venice SoC架构，拥有双IO设计及1.6 TB/s惊人内存带宽。</li><li>💼 圣诞前夕法国爆发抗议生活成本游行，防暴警察逮捕超六百人。</li><li>🌍 以色列特拉维夫爆发反政府示威并演变成严重暴力冲突，数十人受伤。</li></ul>
+    </section>
+    <h2 class="section-heading">🤖 科技与 AI 动态</h2>
+    <article class="news-card" id="art-1">
+      <h3 class="news-title">AMD新一代Venice SoC深度解析：双IO架构突破与内存带宽狂飙</h3>
+      <img class="news-img" src="https://substackcdn.com/image/fetch/$s_!GAGY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d7bfa30-0145-4402-ab14-147300cd03cb_975x522.png" alt="AMD新一代Venice SoC深度解析：双IO架构突破与内存带宽狂飙" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">AMD新一代Venice SoC架构迎来重大调整，首次引入双IO die设计，带来每插槽高达1.6 TB/s的理论内存带宽，树立服务器芯片新标杆。</p>
+      <details class="full-article" data-article-id="art-1">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>在最新的硬件架构探索中，AMD的Zen 6和Zen 6c核心设计展现出令人瞩目的创新。最新SP7系统测试显示，Venice平台配备了16通道的MRDIMM-12800，可实现惊人的每插槽1,638 GB/s理论内存带宽，达到前代Turin系统的2.67倍之多。在CCD（核心复合体晶片）层面上，12核与32核CCD展现出不同的互联链路配置，进一步优化了读写性能。</p><p>更为引人注目的是，Venice架构打破了自Rome至Turin延续多代的单IO die传统，转而采用双IO die设计。这种架构升级使得每一个IO die能够高效分担庞大的数据吞吐压力，将整机性能推向新的高度。这一系列底层架构的深度优化，不仅强化了AMD在数据中心处理器市场的领先地位，也为未来的高性能计算应用奠定了坚实的基础。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：Hacker News Frontpage</span>
+          <a href="https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <article class="news-card" id="art-2">
+      <h3 class="news-title">DeepSeek v4.1 Flash最新版本发布：高性价比与百万上下文支持</h3>
+      <img class="news-img" src="https://compute.cheap/og.png?v=2" alt="DeepSeek v4.1 Flash最新版本发布：高性价比与百万上下文支持" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">DeepSeek最新发布1214版本的v4.1 Flash模型，支持高达1百万上下文输入，并在缓存命中率极高的情况下大幅降低了实际调用成本。</p>
+      <details class="full-article" data-article-id="art-2">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>人工智能领域迎来全新性价比之选，DeepSeek最新发布的1214版本v4.1 Flash基础模型在市场上引发关注。该模型支持文本与图像输入，并具备高达100万token的超大上下文窗口。通过精细的流量混合评估，在高达95.2%的缓存命中率下，其实际运行成本得到了极大的优化，为开发者提供了极具竞争力的API调用方案。</p><p>作为一款性能强劲且支持多模态的先进大模型，v4.1 Flash在保证输出质量的同时，大幅压缩了企业和个人开发者的算力开支。随着各大云服务提供商与第三方平台的接入，该模型正在成为高并发、长文档处理场景下的热门选择，进一步推动了AI技术在各行各业的普惠与规模化落地。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：Hacker News Frontpage</span>
+          <a href="https://compute.cheap/models/deepseek-v4-1-flash" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <article class="news-card" id="art-3">
+      <h3 class="news-title">极客创新：仅需5美元ESP32-S3实现软件定义DECT基站</h3>
+      <img class="news-img" src="https://opengraph.githubassets.com/3c50d634d12cc7af5528f3a9ad8c66f2a5a1dde92ecf1e780799220d60cd5702/gianklug/esp-dect" alt="极客创新：仅需5美元ESP32-S3实现软件定义DECT基站" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">极客利用5美元的ESP32-S3微控制器，通过软件定义无线电技术将Wi-Fi射频重调至DECT频段，成功打造平价无绳电话基站并实现通话。</p>
+      <details class="full-article" data-article-id="art-3">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>开源硬件领域再次诞生令人惊叹的创意项目。开发者利用仅售5美元的ESP32-S3芯片，巧妙地将其Wi-Fi射频作为软件定义无线电（SDR）进行驱动，并成功重调至1.9 GHz的DECT频段。普通的无绳电话手柄能够直接与其进行注册配对并发起真实通话，配合PC端的桥接程序，还能无缝连接至互联网广播或SIP账号。</p><p>值得一提的是，该项目的大部分代码与文档均在人类开发者的主导下由大语言模型（LLM）编写完成。尽管这只是一次实验性质的探索，且在射频合规性与传输功率方面存在一定局限，但它展示了低成本硬件与AI编程代理结合的巨大潜力，为嵌入式通信开发开辟了全新的思路。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：Hacker News Frontpage</span>
+          <a href="https://github.com/gianklug/esp-dect" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <h2 class="section-heading">💼 财经与商业</h2>
+    <article class="news-card" id="art-4">
+      <h3 class="news-title">法国圣诞购物季遭生活成本抗议冲击：警方逮捕数百人</h3>
+      <img class="news-img" src="https://image.cnbcfm.com/api/v1/image/108575172-17977214022026-12-19t212046z_1039935233_rc24bpamrfr7_rtrmadp_0_france-protest.jpeg?v=1797721446&amp;w=1920&amp;h=1080" alt="法国圣诞购物季遭生活成本抗议冲击：警方逮捕数百人" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">法国多座城市在圣诞节前夕爆发抗议生活成本的示威活动，数万民众走上街头，导致关键零售日受到干扰，警方出动大量警力并逮捕了数百人。</p>
+      <details class="full-article" data-article-id="art-4">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>在一年中最为繁忙的假日购物季期间，法国多座主要城市爆发了针对高昂生活成本的抗议浪潮。内政部统计数据显示，大约有7.3万名抗议者走上街头，其中巴黎聚集了数千人。为了维持公共秩序并防止潜在的打砸抢行为，政府提前部署了高达7万名警察和安全部队，在巴黎、马赛和里昂等核心商业区严阵以待。</p><p>尽管大部分集会游行保持和平，但部分地区的交通与零售业务仍受到不同程度的干扰。内政部长在晚间新闻发布会上表示，警方在全国范围内共逮捕了662人，并强调安全部队将保持极高警戒以应对夜间可能出现的骚乱。此次大规模抗议凸显了欧洲民众对当前通胀压力与经济状况的强烈不满。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：CNBC Top News</span>
+          <a href="https://www.cnbc.com/2026/12/19/france-anti-government-protests.html" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <article class="news-card" id="art-5">
+      <h3 class="news-title">美国副总统万斯亚利桑那州发表演讲：向年轻保守派兜售民粹主义愿景</h3>
+      <img class="news-img" src="https://image.cnbcfm.com/api/v1/image/108575169-1797717131099-gettyimages-2252438478-20251221-776383204-caylo_seals-45.jpeg?v=1797717182&amp;w=1920&amp;h=1080" alt="美国副总统万斯亚利桑那州发表演讲：向年轻保守派兜售民粹主义愿景" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">美国副总统万斯在亚利桑那州面向年轻保守派发表民粹主义演讲，猛烈抨击非法移民与企业巨头，为其2028年总统大选铺路。</p>
+      <details class="full-article" data-article-id="art-5">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>随着2028年美国总统大选的战幕逐渐拉开，副总统万斯在凤凰城举行的青年保守派大会上发表了一场备受瞩目的演讲。他向现场充满活力的年轻群体阐述了其标志性的民粹主义政治哲学，将矛头直指失控的非法移民问题以及过度向大企业倾斜的传统共和党建制派，赢得了台下阵阵掌声与欢呼。</p><p>不过，万斯针对企业美国（Corporate America）的严厉批评也夹杂着少数嘘声，反映出这一路线在传统上崇尚自由市场的共和党内部仍存争议。面对近年来民主党在年轻一代选民中取得的优势，万斯试图通过经济民粹主义重塑保守派联盟的吸引力，其政策走向与政治姿态正受到华盛顿政坛的密切关注。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：CNBC Top News</span>
+          <a href="https://www.cnbc.com/2026/12/19/vance-young-conservatives.html" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <article class="news-card" id="art-6">
+      <h3 class="news-title">如何看待朋友职场高光时刻的复杂心理：专家解读与心态调整</h3>
+      <img class="news-img" src="https://image.cnbcfm.com/api/v1/image/108574638-1797607308310-gettyimages-2203575344-rjtls033d.jpeg?v=1797607410&amp;w=1920&amp;h=1080" alt="如何看待朋友职场高光时刻的复杂心理：专家解读与心态调整" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">年末职场晋升与奖项频出，当身边的朋友或同事迎来重大职业喜讯时，内心产生微妙失落并非道德问题，专家建议通过三问法实现自我成长。</p>
+      <details class="full-article" data-article-id="art-6">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>岁末年终，各类职业晋升、年度奖金与荣誉纷至沓来，当身边的朋友或同事迎来职场高光时刻时，许多人会发现自己很难真心实意地感到高兴。心理学专家指出，这种复杂的心理常常被简单归结为嫉妒或艳羡，但实际上它更多地夹杂着对自身现状的焦虑，以及对未来人际关系走向的不确定感。</p><p>研究指出，产生这种情绪并不意味着你是一个“坏人”，相反，他人的公开成就往往迫使我们重新审视自己的人生规划与核心诉求。面对这种心理波动，专家提出了著名的“戈尔德法伯好消息测试”，通过三个层面的自我追问，引导人们将内心的不平衡转化为审视自我、改善生活的积极动力，从而实现更好的心理调节。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：CNBC Top News</span>
+          <a href="https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <h2 class="section-heading">🌍 国际时政与全球要闻</h2>
+    <article class="news-card" id="art-7">
+      <h3 class="news-title">以色列反政府示威演变成严重冲突：特拉维夫数十人受伤被捕</h3>
+      <img class="news-img" src="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg" alt="以色列反政府示威演变成严重冲突：特拉维夫数十人受伤被捕" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">以色列特拉维夫爆发大规模右翼反政府示威，抗议新任总理加迪·艾森科特，示威最终演变成暴力冲突，造成数十名警察与民众受伤。</p>
+      <details class="full-article" data-article-id="art-7">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>数以千计的右翼示威者周六晚间涌上特拉维夫街头，通过投掷石块、纵火和燃放烟花等极端方式，表达对以色列新任总理加迪·艾森科特及其联合政府的强烈不满。面对失控的人群，警方出动水炮和催淚瓦斯进行驱散，冲突导致43名警员受伤，现场另有45人被警方拘捕，部分极端分子甚至喊出了种族歧视口号。</p><p>此次示威被当地媒体形容为迄今为止规模最大、暴力程度最高的一次反政府集会。刚刚被国会罢免的前总理内塔尼亚胡发表视频讲话，呼吁支持者继续抗争，直至新政府倒台。而新政府官员则严厉谴责内塔尼亚胡蓄意煽动仇恨和混乱。这场深刻的政治风暴不仅加剧了以色列国内的社会撕裂，也让该国的安全与稳定面临严峻考验。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：BBC 中文</span>
+          <a href="https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <article class="news-card" id="art-8">
+      <h3 class="news-title">澳大利亚内政部遭遇网络攻击：多项非核心在线服务被迫离线</h3>
+      <img class="news-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg" alt="澳大利亚内政部遭遇网络攻击：多项非核心在线服务被迫离线" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">澳大利亚内政部证实近期遭到网络攻击，部分非核心在线服务和表单作为预防措施已被临时关闭，黑客活动呈现出前所未有的高频态势。</p>
+      <details class="full-article" data-article-id="art-8">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>澳大利亚政府网络安全防线再次面临严峻挑战。联邦内政部于周日公开证实，该部门目前正在应对一起网络安全事件，该事件对“少量非核心在线服务”造成了直接影响。作为预防性措施，官方已将部分在线表单与服务门户临时关闭，相关安全专家正在全力开展技术调查与漏洞修复工作。</p><p>这一事件发生在大批澳大利亚关键机构近期连续遭遇网络攻击的背景之下。此前，包括Woolworths、Kmart、Coles等主流零售巨头，以及澳大利亚邮政和国民银行等机构均未能幸免。内政部长托尼·伯克指出，当前企业和政府正面临前所未有的高频黑客攻击，且犯罪分子正广泛借助人工智能工具升级网络犯罪手段，政府呼吁社会各界保持高度警惕。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：BBC World</span>
+          <a href="https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <article class="news-card" id="art-9">
+      <h3 class="news-title">电影《沙丘3》中国首映礼及提前点映因故取消引发影迷热议</h3>
+      <img class="news-img" src="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg" alt="电影《沙丘3》中国首映礼及提前点映因故取消引发影迷热议" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">备受期待的好莱坞科幻巨制《沙丘3》中国首映礼及点映场次突然宣布取消，此前该片服装设计师的相关涉华不当言论引发监管部门高度关注。</p>
+      <details class="full-article" data-article-id="art-9">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>好莱坞科幻大片《沙丘3》（Dune: Part Three）在中国的宣传宣发工作遭遇突发变故。片方在社交媒体发布官方公告称，原定于本周在北京举行的首映礼及相关观影活动因“活动安排调整”而取消。与此同时，全国多家影院也向外界证实，该片原定于本周末开展的全国大规模提前点映场次已被紧急叫停，票款也已陆续退还给广大影迷。</p><p>此次风波的导火索被指与该片服装设计师此前在接受时尚杂志访问时的言论有关。由于相关表述触及了中国在涉藏问题上的原则底线，引发了监管部门与广大网民的高度敏感与不满。尽管目前影片暂定的大银幕正式公映日期尚未最终官宣撤档，但这一突发事件再次凸显了好莱坞电影公司在开拓中国庞大票仓时，对于政治红线与文化敏感性的把控依然面临巨大挑战。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：BBC 中文</span>
+          <a href="https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <h2 class="section-heading">🇨🇳 国内热点与社会民生</h2>
+    <article class="news-card" id="art-10">
+      <h3 class="news-title">长三角外贸交出亮眼成绩单：前11个月进出口同比增长超两成</h3>
+      
+      <p class="news-summary">海关最新数据显示，今年前11个月长三角地区外贸进出口总值突破19万亿元，连续21个月保持正增长，新质生产力正成为外贸增长新动能。</p>
+      <details class="full-article" data-article-id="art-10">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>今年前11个月，中国经济发展核心引擎之一的长三角地区交出了一份亮眼的外贸成绩单。据海关统计，长三角地区外贸进出口总额达到19.02万亿元，同比增长22.9%，占全国外贸总值的比重进一步提升至38.2%，彰显出强大的外贸大盘韧性与区域协同优势。其中，民营企业继续保持第一大外贸主体地位，历史同期首次突破10万亿元大关。</p><p>在贸易结构方面，全球数字化与智能化需求的高速增长有力推动了外贸“含新量”的不断提升。前11个月中，集成电路等AI硬件产品出口实现倍增，高新技术产品贸易实现56.7%的高速增长。与此同时，长三角对东盟、欧盟及共建“一带一路”国家等新兴市场的贸易保持两位数增速，深度融入全球产业链供应链，为全国外贸稳增长发挥了无可替代的战略支撑作用。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：中新网要闻</span>
+          <a href="https://www.chinanews.com.cn/cj/2026/12-20/10751945.shtml" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <article class="news-card" id="art-11">
+      <h3 class="news-title">北京每年520万吨园林废弃物去哪儿了？落叶的绿色“重生之路”</h3>
+      
+      <p class="news-summary">北京市每年产生约520万吨园林绿化废弃物，其中落叶占了一半。通过就地还田、高温堆肥与工业化深加工，这些落叶正重返城市的绿色循环中。</p>
+      <details class="full-article" data-article-id="art-11">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>随着深秋落幕，北京街头和公园的落叶去向引发关注。据统计，北京市每年产生的园林绿化废弃物总量约为520万吨，其中落叶占比高达一半。为了实现绿色可持续发展，这些落叶并没有被简单一烧了之，而是踏上了一条精细化的“重生之路”。在满足防火与通行安全的前提下，林地和公园内的落叶被就地粉碎、堆肥还田，成为滋润土壤天然的“被子”。</p><p>而在道路上集中清扫收集的落叶和细枝条，则被统一运送至专业处置场站，经过预处理、碎解、离解、高温消杀等多道工序，华丽转身为用于土壤改良的有机基质、育苗栽培基质，甚至是生态透水砖与生物质燃料。从自然循环到高科技加工，北京正逐步拓宽园林废弃物的资源化利用路径，为超大城市的生态建设注入源源不断的绿色动能。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：中新网要闻</span>
+          <a href="https://www.chinanews.com.cn/life/2026/12-20/10751942.shtml" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <article class="news-card" id="art-12">
+      <h3 class="news-title">斯诺克苏格兰公开赛半决赛：中国球手吴宜泽与周跃龙会师决赛</h3>
+      
+      <p class="news-summary">2026斯诺克苏格兰公开赛半决赛上演中国德比与惊险逆转，吴宜泽与周跃龙双双击败各自对手，提前为中国军团锁定本届赛事的冠亚军。</p>
+      <details class="full-article" data-article-id="art-12">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>在苏格兰爱丁堡进行的2026斯诺克苏格兰公开赛半决赛中，中国军团大放异彩，提前包揽了本届赛事的冠亚军。在一场荡气回肠的较量中，年轻球手吴宜泽迎战四届世锦赛冠军约翰·希金斯。吴宜泽在开局4比0领先的绝对优势下遭遇对手疯狂反扑，被连扳四局追平；但在决胜局的关键时刻，吴宜泽顶住巨大压力完成长台超分，以6比5险胜老将挺进决赛。</p><p>与此同时，另一场半决赛在两位中国选手周跃龙与庞俊旭之间展开。周跃龙在一度领先的情况下同样遭遇顽强抵抗，最终凭借第十局的出色发挥以6比4淘汰庞俊旭。随着两位优秀的中国选手成功会师决赛，这也意味着中国斯诺克继2024年之后再次在该项赛事中实现冠亚军的提前锁定，展现出中国台球运动整体崛起的强劲势头。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：中新网要闻</span>
+          <a href="https://www.chinanews.com.cn/ty/2026/12-20/10751939.shtml" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+  </div>
+  <script>
+    (function () {
+      function openHashArticle() {
+        const hash = window.location.hash.replace("#", "");
+        if (!hash) return;
+        const target = document.getElementById(hash);
+        if (!target) return;
+        const details = target.querySelector("details");
+        if (details) details.open = true;
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+      window.addEventListener("load", openHashArticle);
+      window.addEventListener("hashchange", openHashArticle);
+    })();
+  </script>
+</body>
+</html>
