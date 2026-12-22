@@ -9,7 +9,7 @@
     <atom:link href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description><![CDATA[每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，配早咖啡风片头与温暖氛围铺底，陪伴通勤路上的 15–20 分钟。]]></description>
-    <lastBuildDate>Mon, 21 Dec 2026 22:59:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:57:14 +0000</lastBuildDate>
     <itunes:subtitle>阿乐的每日晨间深度新闻播客</itunes:subtitle>
     <itunes:author>阿乐 &amp; AI 晨间编辑部</itunes:author>
     <itunes:summary>每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，配早咖啡风片头与温暖氛围铺底，陪伴通勤路上的 15–20 分钟。</itunes:summary>
@@ -28,6 +28,97 @@
     <itunes:category text="News">
       <itunes:category text="Daily News" />
     </itunes:category>
+    <item>
+      <title>赛博豆浆油条 | 12月23日：AI双雄同日交锋与全球供应链变局</title>
+      <link>https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-23.html</link>
+      <guid isPermaLink="false">cyber-doujiang-2026-12-23</guid>
+      <pubDate>Tue, 22 Dec 2026 22:57:14 +0000</pubDate>
+      <description><![CDATA[Anthropic发布Opus 5.6双模型迎战OpenAI，美众议院通过AI芯片出口管制新法案，中国智造与跨境出海展现强劲韧性。]]></description>
+      <itunes:summary>Anthropic发布Opus 5.6双模型迎战OpenAI，美众议院通过AI芯片出口管制新法案，中国智造与跨境出海展现强劲韧性。</itunes:summary>
+      <content:encoded><![CDATA[<h2>📋 今日三大核心看点</h2>
+<ul>
+<li>🤖 Anthropic重磅发布Opus 5.6与Sonnet 5.6双模型，以加量不加价策略登顶多项基准测试，但严格的安全限制意外引发开发者退订潮。</li>
+<li>💼 美国国会通过旨在收紧对华尖端AI芯片出口的现代化法案，特朗普对是否签署该法案持观望态度，引发科技股与供应链持续震荡。</li>
+<li>🇨🇳 国际多方经济机构密集上调中国2026年经济增速预期，高技术制造业与跨境电商新动能成为世界经济的重要稳定引擎。</li>
+</ul>
+<h2>🤖 科技与 AI 动态</h2>
+<h3>Grammarly就AI专家评审功能涉嫌侵权达成和解</h3>
+<p><img alt="Grammarly就AI专家评审功能涉嫌侵权达成和解" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" /><br />
+Grammarly母公司Superhuman同意支付300万至350万美元，以达成对其AI“专家评审”功能未经授权使用The Verge等专家姓名的集体诉讼和解。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-23.html#art-1">📖 点击阅读详细中文全文</a> · 来源：The Verge</p>
+<h2>💼 财经与商业</h2>
+<h3>特朗普对是否签署AI芯片出口管制法案持观望态度</h3>
+<p><img alt="特朗普对是否签署AI芯片出口管制法案持观望态度" src="https://image.cnbcfm.com/api/v1/image/108575705-1797883188287-gettyimages-2311077043-jr_12620_4fd5ygjl.jpeg?v=1797883234&amp;w=1920&amp;h=1080" /><br />
+美国总统特朗普在佛罗里达州表示“走着瞧”，未明确承诺是否签署旨在收紧对华尖端AI芯片出口的两党立法，面临在年底国会休会期被动否决的可能。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-23.html#art-2">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>标普下调英伟达信用评级，科技股与能源板块震荡</h3>
+<p><img alt="标普下调英伟达信用评级，科技股与能源板块震荡" src="https://image.cnbcfm.com/api/v1/image/108561646-17961465742026-12-01t173311z_1607020002_rc24zoa36dmb_rtrmadp_0_nvidia-ai.jpeg?v=1796146603&amp;w=1920&amp;h=1080" /><br />
+受国会出口管制立法及潜在违规风险影响，标普全球将英伟达信用评级下调至AA-，当日市场科技股普遍承压，而油气能源板块则随国际油价走高。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-23.html#art-3">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>美国CDC发布五点计划，力图恢复麻疹消除地位</h3>
+<p><img alt="美国CDC发布五点计划，力图恢复麻疹消除地位" src="https://image.cnbcfm.com/api/v1/image/108279761-17738552782026-03-18t172048z_2103351090_rc257kabu25l_rtrmadp_0_health-usa.jpeg?v=1773855295&amp;w=1920&amp;h=1080" /><br />
+面对数十年来最高水平的麻疹疫情，美国疾控中心（CDC）发布五大核心应对计划，旨在提升疫苗接种率并夺回美洲卫生组织的麻疹消除认证。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-23.html#art-4">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>以色列新任总理爱森科特赴佛州首次会晤特朗普</h3>
+<p><img alt="以色列新任总理爱森科特赴佛州首次会晤特朗普" src="https://image.cnbcfm.com/api/v1/image/108576301-1797958083262-Israel_Trump.jpg?v=1797958182&amp;w=1920&amp;h=1080" /><br />
+上任不到两周的以色列新总理爱森科特抵达佛州海湖庄园会晤特朗普，双方将就遏制伊朗核计划及加沙重建等核心议题展开闭门磋商。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-23.html#art-5">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h2>🌍 国际时政与全球要闻</h2>
+<h3>以总理爱森科特首会特朗普，聚焦伊朗核武与加沙局势</h3>
+<p><img alt="以总理爱森科特首会特朗普，聚焦伊朗核武与加沙局势" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg" /><br />
+上任12天的以色列总理爱森科特在佛州会晤美国总统特朗普，双方就防范伊朗核威胁及加沙和平协议的执行路径展开关键地缘政治对话。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-23.html#art-6">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>俄乌冲突升级桥梁攻防战，扎波罗热空袭致重大伤亡</h3>
+<p><img alt="俄乌冲突升级桥梁攻防战，扎波罗热空袭致重大伤亡" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg" /><br />
+在首轮48小时圣诞停火协议生效前，俄乌双方加剧对战略桥梁的空袭对抗，乌南部城市扎波罗热遭俄军猛烈轰炸导致6人死亡及大面积停电。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-23.html#art-7">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>特朗普被指低价出售红十字会旧址引发民主党抨击</h3>
+<p><img alt="特朗普被指低价出售红十字会旧址引发民主党抨击" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1efe/live/892d88d0-fe44-11f1-a1c3-f32b9e31c188.jpg" /><br />
+美国总务管理局拟以2500万美元将白宫附近的历史建筑红十字会总部出售给特朗普图书馆基金会，此举遭民主党人猛烈抨击并被斥为“利益输送”。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-23.html#art-8">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>SpaceX成功实现星舰助推器与飞船的历史性双回收</h3>
+<p><img alt="SpaceX成功实现星舰助推器与飞船的历史性双回收" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg" /><br />
+SpaceX在周二下午成功完成了“星舰”飞船第16次飞行上层级的捕获，结合前一日回收的超重型助推器，首次实现了轨道级火箭双回收的壮举。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-23.html#art-9">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h2>🇨🇳 国内热点与社会民生</h2>
+<h3>AI客服“转人工难”频现，消协呼吁规范智能服务</h3>
+<p>面对电商及售后领域普遍存在的AI客服机械应答、转人工嵌套繁琐以及越权回复等乱象，消费者权益保护与平台责任正面临严峻挑战。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-23.html#art-10">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h3>从义乌到全球：中国好物出海的品质升级与供应链密码</h3>
+<p>依托跨境电商的强劲增长，扫地机器人、国风怀表等中国智造凭借过硬的技术、创新的设计与成熟的供应链体系，正在持续引领全球消费新风尚。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-23.html#art-11">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h3>世行及经合组织接连上调预期，国际机构缘何看好中国经济</h3>
+<p>世界银行与经合组织近期相继上调中国2026年经济增速预期，高技术制造业、人工智能创新及积极的宏观政策成为国际机构看好中国经济的核心支撑。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-23.html#art-12">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h2>💡 行业深度与商业洞察</h2>
+<h3>心衰大药预期走弱，信立泰借SAL0117首开海外BD新局</h3>
+<p><img alt="心衰大药预期走弱，信立泰借SAL0117首开海外BD新局" src="https://images.tmtpost.com/uploads/images/2026/12/46221798aab4a268bfed485409610b06_1797945900.png" /><br />
+面对年内股价近腰斩及核心心衰管线临床预期转弱，信立泰宣布将早期口服整合素抑制剂SAL0117全球权益授权给美企，实现上市17年来首单创新药BD突破。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-23.html#art-13">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
+<h3>从15万条评价中掘金：中国智能硬件出海的场景验证法则</h3>
+<p><img alt="从15万条评价中掘金：中国智能硬件出海的场景验证法则" src="https://images.tmtpost.com/uploads/images/2026/12/e312a0d78eb33a6c0590d01c0a98738d_1797942750.jpg" /><br />
+亚马逊全球开店发布的白皮书揭示，中国智能硬件出海企业正通过深度挖掘海量用户真实评价与退货数据，在竞争激烈的海外市场实现精准的场景创新与破局。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-23.html#art-14">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
+<h3>Anthropic发布Claude 5.6双模型正面迎战OpenAI</h3>
+<p><img alt="Anthropic发布Claude 5.6双模型正面迎战OpenAI" src="https://images.tmtpost.com/uploads/images/2026/12/22/6ab447ea69f8a02bea810d031c265654_1797930922_db97b87d.jpeg" /><br />
+Anthropic压轴发布Opus 5.6与Sonnet 5.6旗舰双模型，以加量不加价的API策略登顶智能指数，但其收紧的安全限制也引发了开发者的广泛争议。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-23.html#art-15">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
+<h3>REDMI Note 18 Pro Max评测：涨价潮下的“好用”大屏续航旗舰</h3>
+<p><img alt="REDMI Note 18 Pro Max评测：涨价潮下的“好用”大屏续航旗舰" src="https://s3.ifanr.com/wp-content/uploads/2026/12/7M300842-scaled.jpg" /><br />
+面对存储物料成本攀升的行业大潮，REDMI推出主打10080mAh超大电池与1.5K高刷大屏的Note 18 Pro Max，坚守平价手机的高质价比底线。<br />
+👉 <a href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-23.html#art-16">📖 点击阅读详细中文全文</a> · 来源：爱范儿</p>
+<h2>🔍 本期播客深度拆解话题</h2>
+<ol>
+<li>Anthropic Claude 5.6 双模型发布与开发者争议</li>
+<li>美拟收紧AI芯片出口管制与特朗普的政策博弈</li>
+<li>中国智造出海：从高性价比向核心技术与场景创新的跃迁</li>
+</ol>]]></content:encoded>
+      <enclosure url="https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-23.mp3" length="13665814" type="audio/mpeg" />
+      <itunes:duration>00:14:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://1642479344-Leo.github.io/Drive-doujiang-podcast/cover.jpg" />
+    </item>
     <item>
       <title>赛博豆浆油条 | 12月22日：OpenAI模型集体失控办婚礼与美参众两院通过AI芯片出口限制</title>
       <link>https://1642479344-Leo.github.io/Drive-doujiang-podcast/episodes/2026-12-22.html</link>
