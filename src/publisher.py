@@ -301,7 +301,6 @@ a:hover { text-decoration: underline; }
   border-radius: 14px; padding: 18px; margin-bottom: 16px;
 }
 .sticky-player {
-  position: sticky; top: 8px; z-index: 20;
   background: rgba(23, 26, 36, 0.95);
   backdrop-filter: blur(10px);
   border: 1px solid var(--border);
